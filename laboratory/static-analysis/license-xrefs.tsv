@@ -1,0 +1,7 @@
+instruction_rva	function_start_rva	string_file_offset	interpretation
+0x29ed48	0x29bf40	0x26074f2	Native reference to the Ed25519 algorithm name. Association with the certificate verifier remains open.
+0x193fc8d	0x19393e3	0x2098e70	Expired license key message.
+0x193fcfd	0x19393e3	0x2099048	Local certificate storage failure message.
+0x193fda5	0x19393e3	0x20993b8	Invalid certificate signature message.
+0x198cea3	0x198cda0	0x20a6e00	Revoked or expired license message.
+0x1a480eb	0x1a47f20	0x20b6510	Native reference to the license redemption operation.

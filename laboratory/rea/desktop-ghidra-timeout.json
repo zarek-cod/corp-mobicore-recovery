@@ -1,0 +1,11 @@
+{
+  "artifact_sha256": "06830236a10b48eb7d560c7817453c57cf465963e708b647be40ceff4a83c4b1",
+  "provider": "ghidra",
+  "provider_version": "12.1.4",
+  "code": "provider_timeout",
+  "startup_deadline_ms": 330000,
+  "reason": "Ghidra did not finish importing and analyzing the target before the configured startup deadline.",
+  "coverage": "incomplete",
+  "memory_error_confirmed": false,
+  "fallback": "REA PE inspection, direct Ghidra import with focused scripts, and independent offline PE/QML parsing"
+}

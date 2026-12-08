@@ -1,0 +1,775 @@
+{
+  "delivery": "Resumen con conteo por biblioteca y funciones seleccionadas",
+  "evidence_id": "ev_d295bb6a9f774c922acfe1ab0fa73813ac0a2d92ee6860ff3c7bae9ba16efe19",
+  "subject": {
+    "name": "MobiCoreDesktop.exe",
+    "digest": {
+      "sha256": "06830236a10b48eb7d560c7817453c57cf465963e708b647be40ceff4a83c4b1"
+    },
+    "local_path": "<LAB>/laboratory/installed-reference/MobiCoreDesktop.exe",
+    "format": "pe",
+    "architecture": "x86_64"
+  },
+  "provider": {
+    "id": "rea-pe-imports",
+    "name": "REA PE import parser",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_pe_imports",
+  "parameters": {
+    "path": "<LAB>/laboratory/installed-reference/MobiCoreDesktop.exe",
+    "max_file_bytes": 67108864,
+    "max_dlls": 256,
+    "max_functions": 8192
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "artifact": {
+      "path": "<LAB>/laboratory/installed-reference/MobiCoreDesktop.exe",
+      "sha256": "06830236a10b48eb7d560c7817453c57cf465963e708b647be40ceff4a83c4b1",
+      "bytes": 41744896
+    },
+    "format": "pe32-plus",
+    "machine": 34404,
+    "bits": 64,
+    "architecture": "amd64",
+    "import_directory": {
+      "rva": 40944392,
+      "size": 1460,
+      "locations": [
+        {
+          "offset": 40940808,
+          "bytes": 1460
+        }
+      ]
+    },
+    "delay_import_directory": null,
+    "imports": [
+      {
+        "name": "Qt6Quick.dll",
+        "count": 113,
+        "selected_functions": []
+      },
+      {
+        "name": "WS2_32.dll",
+        "count": 28,
+        "selected_functions": []
+      },
+      {
+        "name": "IPHLPAPI.DLL",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "USER32.dll",
+        "count": 99,
+        "selected_functions": []
+      },
+      {
+        "name": "GDI32.dll",
+        "count": 4,
+        "selected_functions": []
+      },
+      {
+        "name": "d3d11.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "dxgi.dll",
+        "count": 2,
+        "selected_functions": []
+      },
+      {
+        "name": "dwmapi.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "SETUPAPI.dll",
+        "count": 17,
+        "selected_functions": []
+      },
+      {
+        "name": "CRYPT32.dll",
+        "count": 2,
+        "selected_functions": [
+          {
+            "hint": 195,
+            "name": "CryptProtectData",
+            "ordinal": null,
+            "ilt_rva": 40945936,
+            "iat_rva": 33878096,
+            "thunk_hex": "271244e"
+          },
+          {
+            "hint": 225,
+            "name": "CryptUnprotectData",
+            "ordinal": null,
+            "ilt_rva": 40945944,
+            "iat_rva": 33878104,
+            "thunk_hex": "2712438"
+          }
+        ]
+      },
+      {
+        "name": "ncrypt.dll",
+        "count": 11,
+        "selected_functions": []
+      },
+      {
+        "name": "ntdll.dll",
+        "count": 4,
+        "selected_functions": []
+      },
+      {
+        "name": "D3DCOMPILER_47.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "MFPlat.DLL",
+        "count": 8,
+        "selected_functions": []
+      },
+      {
+        "name": "ole32.dll",
+        "count": 8,
+        "selected_functions": []
+      },
+      {
+        "name": "SHELL32.dll",
+        "count": 5,
+        "selected_functions": []
+      },
+      {
+        "name": "WINMM.dll",
+        "count": 4,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-processenvironment-l1-1-0.dll",
+        "count": 3,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-file-l1-1-0.dll",
+        "count": 23,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-handle-l1-1-0.dll",
+        "count": 2,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-errorhandling-l1-1-0.dll",
+        "count": 3,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-namedpipe-l1-1-0.dll",
+        "count": 2,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-synch-l1-1-0.dll",
+        "count": 8,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-synch-l1-2-1.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "count": 12,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-processthreads-l1-1-1.dll",
+        "count": 2,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-processthreads-l1-1-3.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-sysinfo-l1-1-0.dll",
+        "count": 7,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-libraryloader-l1-2-0.dll",
+        "count": 7,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-psapi-l1-1-0.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-string-l1-1-0.dll",
+        "count": 2,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-toolhelp-l1-1-0.dll",
+        "count": 3,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-kernel32-legacy-l1-1-0.dll",
+        "count": 3,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-synch-l1-2-0.dll",
+        "count": 5,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-registry-l1-1-0.dll",
+        "count": 11,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-io-l1-1-0.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-service-management-l1-1-0.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-version-l1-1-1.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-version-l1-1-0.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-heap-l2-1-0.dll",
+        "count": 3,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-heap-obsolete-l1-1-0.dll",
+        "count": 2,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-file-l2-1-0.dll",
+        "count": 2,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-timezone-l1-1-0.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "libcrypto-3-x64.dll",
+        "count": 39,
+        "selected_functions": [
+          {
+            "hint": 2034,
+            "name": "EVP_PKEY_CTX_new_id",
+            "ordinal": null,
+            "ilt_rva": 40960592,
+            "iat_rva": 33892752,
+            "thunk_hex": "2713264"
+          },
+          {
+            "hint": 2217,
+            "name": "EVP_PKEY_keygen_init",
+            "ordinal": null,
+            "ilt_rva": 40960600,
+            "iat_rva": 33892760,
+            "thunk_hex": "271327a"
+          },
+          {
+            "hint": 2151,
+            "name": "EVP_PKEY_derive",
+            "ordinal": null,
+            "ilt_rva": 40960608,
+            "iat_rva": 33892768,
+            "thunk_hex": "271338c"
+          },
+          {
+            "hint": 2216,
+            "name": "EVP_PKEY_keygen",
+            "ordinal": null,
+            "ilt_rva": 40960632,
+            "iat_rva": 33892792,
+            "thunk_hex": "2713292"
+          },
+          {
+            "hint": 2106,
+            "name": "EVP_PKEY_Q_keygen",
+            "ordinal": null,
+            "ilt_rva": 40960736,
+            "iat_rva": 33892896,
+            "thunk_hex": "27133f0"
+          },
+          {
+            "hint": 2207,
+            "name": "EVP_PKEY_get_raw_private_key",
+            "ordinal": null,
+            "ilt_rva": 40960776,
+            "iat_rva": 33892936,
+            "thunk_hex": "27132a4"
+          },
+          {
+            "hint": 2208,
+            "name": "EVP_PKEY_get_raw_public_key",
+            "ordinal": null,
+            "ilt_rva": 40960792,
+            "iat_rva": 33892952,
+            "thunk_hex": "27132c4"
+          },
+          {
+            "hint": 2167,
+            "name": "EVP_PKEY_free",
+            "ordinal": null,
+            "ilt_rva": 40960800,
+            "iat_rva": 33892960,
+            "thunk_hex": "27132e2"
+          },
+          {
+            "hint": 1992,
+            "name": "EVP_PKEY_CTX_free",
+            "ordinal": null,
+            "ilt_rva": 40960808,
+            "iat_rva": 33892968,
+            "thunk_hex": "27132f2"
+          },
+          {
+            "hint": 2271,
+            "name": "EVP_PKEY_new_raw_private_key",
+            "ordinal": null,
+            "ilt_rva": 40960816,
+            "iat_rva": 33892976,
+            "thunk_hex": "2713306"
+          },
+          {
+            "hint": 2273,
+            "name": "EVP_PKEY_new_raw_public_key",
+            "ordinal": null,
+            "ilt_rva": 40960824,
+            "iat_rva": 33892984,
+            "thunk_hex": "2713326"
+          },
+          {
+            "hint": 2031,
+            "name": "EVP_PKEY_CTX_new",
+            "ordinal": null,
+            "ilt_rva": 40960832,
+            "iat_rva": 33892992,
+            "thunk_hex": "2713344"
+          },
+          {
+            "hint": 2155,
+            "name": "EVP_PKEY_derive_set_peer",
+            "ordinal": null,
+            "ilt_rva": 40960864,
+            "iat_rva": 33893024,
+            "thunk_hex": "2713370"
+          },
+          {
+            "hint": 2153,
+            "name": "EVP_PKEY_derive_init",
+            "ordinal": null,
+            "ilt_rva": 40960880,
+            "iat_rva": 33893040,
+            "thunk_hex": "2713358"
+          }
+        ]
+      },
+      {
+        "name": "Qt6Qml.dll",
+        "count": 68,
+        "selected_functions": []
+      },
+      {
+        "name": "Qt6Network.dll",
+        "count": 84,
+        "selected_functions": [
+          {
+            "hint": 1825,
+            "name": "?setRedirectPolicy@QNetworkAccessManager@@QEAAXW4RedirectPolicy@QNetworkRequest@@@Z",
+            "ordinal": null,
+            "ilt_rva": 40954952,
+            "iat_rva": 33887112,
+            "thunk_hex": "27150e0"
+          },
+          {
+            "hint": 1343,
+            "name": "?put@QNetworkAccessManager@@QEAAPEAVQNetworkReply@@AEBVQNetworkRequest@@AEBVQByteArray@@@Z",
+            "ordinal": null,
+            "ilt_rva": 40954960,
+            "iat_rva": 33887120,
+            "thunk_hex": "2715082"
+          },
+          {
+            "hint": 648,
+            "name": "?createRequest@QNetworkAccessManager@@MEAAPEAVQNetworkReply@@W4Operation@1@AEBVQNetworkRequest@@PEAVQIODevice@@@Z",
+            "ordinal": null,
+            "ilt_rva": 40954968,
+            "iat_rva": 33887128,
+            "thunk_hex": "271500e"
+          },
+          {
+            "hint": 2022,
+            "name": "?supportedSchemes@QNetworkAccessManager@@UEBA?AV?$QList@VQString@@@@XZ",
+            "ordinal": null,
+            "ilt_rva": 40954976,
+            "iat_rva": 33887136,
+            "thunk_hex": "2714fc4"
+          },
+          {
+            "hint": 1403,
+            "name": "?qt_metacall@QNetworkAccessManager@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z",
+            "ordinal": null,
+            "ilt_rva": 40954984,
+            "iat_rva": 33887144,
+            "thunk_hex": "2714f7a"
+          },
+          {
+            "hint": 1432,
+            "name": "?qt_metacast@QNetworkAccessManager@@UEAAPEAXPEBD@Z",
+            "ordinal": null,
+            "ilt_rva": 40954992,
+            "iat_rva": 33887152,
+            "thunk_hex": "2714f44"
+          },
+          {
+            "hint": 1153,
+            "name": "?metaObject@QNetworkAccessManager@@UEBAPEBUQMetaObject@@XZ",
+            "ordinal": null,
+            "ilt_rva": 40955000,
+            "iat_rva": 33887160,
+            "thunk_hex": "2714f06"
+          },
+          {
+            "hint": 1287,
+            "name": "?post@QNetworkAccessManager@@QEAAPEAVQNetworkReply@@AEBVQNetworkRequest@@AEBVQByteArray@@@Z",
+            "ordinal": null,
+            "ilt_rva": 40955008,
+            "iat_rva": 33887168,
+            "thunk_hex": "2714ea8"
+          },
+          {
+            "hint": 845,
+            "name": "?get@QNetworkAccessManager@@QEAAPEAVQNetworkReply@@AEBVQNetworkRequest@@@Z",
+            "ordinal": null,
+            "ilt_rva": 40955096,
+            "iat_rva": 33887256,
+            "thunk_hex": "2714c4a"
+          },
+          {
+            "hint": 204,
+            "name": "??1QNetworkAccessManager@@UEAA@XZ",
+            "ordinal": null,
+            "ilt_rva": 40955104,
+            "iat_rva": 33887264,
+            "thunk_hex": "2714c26"
+          },
+          {
+            "hint": 79,
+            "name": "??0QNetworkAccessManager@@QEAA@PEAVQObject@@@Z",
+            "ordinal": null,
+            "ilt_rva": 40955112,
+            "iat_rva": 33887272,
+            "thunk_hex": "2714bf4"
+          }
+        ]
+      },
+      {
+        "name": "Qt6Gui.dll",
+        "count": 153,
+        "selected_functions": []
+      },
+      {
+        "name": "Qt6Core.dll",
+        "count": 728,
+        "selected_functions": [
+          {
+            "hint": 5570,
+            "name": "?qRegisterResourceData@@YA_NHPEBE00@Z",
+            "ordinal": null,
+            "ilt_rva": 40949568,
+            "iat_rva": 33881728,
+            "thunk_hex": "271d6a0"
+          }
+        ]
+      },
+      {
+        "name": "ADVAPI32.dll",
+        "count": 5,
+        "selected_functions": []
+      },
+      {
+        "name": "MSVCP140.dll",
+        "count": 187,
+        "selected_functions": []
+      },
+      {
+        "name": "MSVCP140_ATOMIC_WAIT.dll",
+        "count": 3,
+        "selected_functions": []
+      },
+      {
+        "name": "AVRT.dll",
+        "count": 3,
+        "selected_functions": []
+      },
+      {
+        "name": "WINUSB.DLL",
+        "count": 12,
+        "selected_functions": [
+          {
+            "hint": 19,
+            "name": "WinUsb_QueryPipe",
+            "ordinal": null,
+            "ilt_rva": 40958072,
+            "iat_rva": 33890232,
+            "thunk_hex": "27217c2"
+          },
+          {
+            "hint": 29,
+            "name": "WinUsb_SetPipePolicy",
+            "ordinal": null,
+            "ilt_rva": 40958080,
+            "iat_rva": 33890240,
+            "thunk_hex": "27217d6"
+          },
+          {
+            "hint": 23,
+            "name": "WinUsb_ReadPipe",
+            "ordinal": null,
+            "ilt_rva": 40958088,
+            "iat_rva": 33890248,
+            "thunk_hex": "27217ee"
+          },
+          {
+            "hint": 18,
+            "name": "WinUsb_QueryInterfaceSettings",
+            "ordinal": null,
+            "ilt_rva": 40958096,
+            "iat_rva": 33890256,
+            "thunk_hex": "27217a2"
+          },
+          {
+            "hint": 4,
+            "name": "WinUsb_Free",
+            "ordinal": null,
+            "ilt_rva": 40958104,
+            "iat_rva": 33890264,
+            "thunk_hex": "2721794"
+          },
+          {
+            "hint": 14,
+            "name": "WinUsb_Initialize",
+            "ordinal": null,
+            "ilt_rva": 40958112,
+            "iat_rva": 33890272,
+            "thunk_hex": "2721780"
+          },
+          {
+            "hint": 11,
+            "name": "WinUsb_GetOverlappedResult",
+            "ordinal": null,
+            "ilt_rva": 40958120,
+            "iat_rva": 33890280,
+            "thunk_hex": "272186e"
+          },
+          {
+            "hint": 25,
+            "name": "WinUsb_ResetPipe",
+            "ordinal": null,
+            "ilt_rva": 40958128,
+            "iat_rva": 33890288,
+            "thunk_hex": "272182e"
+          },
+          {
+            "hint": 30,
+            "name": "WinUsb_SetPowerPolicy",
+            "ordinal": null,
+            "ilt_rva": 40958136,
+            "iat_rva": 33890296,
+            "thunk_hex": "2721856"
+          },
+          {
+            "hint": 36,
+            "name": "WinUsb_WritePipe",
+            "ordinal": null,
+            "ilt_rva": 40958144,
+            "iat_rva": 33890304,
+            "thunk_hex": "2721800"
+          },
+          {
+            "hint": 2,
+            "name": "WinUsb_ControlTransfer",
+            "ordinal": null,
+            "ilt_rva": 40958152,
+            "iat_rva": 33890312,
+            "thunk_hex": "2721814"
+          },
+          {
+            "hint": 0,
+            "name": "WinUsb_AbortPipe",
+            "ordinal": null,
+            "ilt_rva": 40958160,
+            "iat_rva": 33890320,
+            "thunk_hex": "2721842"
+          }
+        ]
+      },
+      {
+        "name": "VERSION.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "VCRUNTIME140.dll",
+        "count": 19,
+        "selected_functions": []
+      },
+      {
+        "name": "VCRUNTIME140_1.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "count": 27,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-crt-heap-l1-1-0.dll",
+        "count": 5,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-crt-string-l1-1-0.dll",
+        "count": 17,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-crt-math-l1-1-0.dll",
+        "count": 24,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-crt-convert-l1-1-0.dll",
+        "count": 8,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-crt-environment-l1-1-0.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "count": 20,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "count": 2,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-crt-time-l1-1-0.dll",
+        "count": 2,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-crt-utility-l1-1-0.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-crt-locale-l1-1-0.dll",
+        "count": 2,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-localization-l1-2-0.dll",
+        "count": 2,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-file-l1-2-2.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-interlocked-l1-1-0.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-profile-l1-1-0.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "api-ms-win-core-debug-l1-1-0.dll",
+        "count": 1,
+        "selected_functions": []
+      }
+    ],
+    "delay_imports": [],
+    "imphash": {
+      "algorithm": "pefile",
+      "md5": "c029f114a7ce9d79a6dca92728566c19",
+      "reason": null
+    },
+    "coverage": {
+      "status": "complete",
+      "reason": null,
+      "examined_dlls": 72,
+      "imports": 1835,
+      "delay_imports": 0
+    },
+    "issues": [],
+    "limitations": [
+      "Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.",
+      "Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.",
+    "Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved."
+  ],
+  "relationship_coverage": null,
+  "locations": [
+    {
+      "kind": "artifact-path",
+      "path": "<LAB>/laboratory/installed-reference/MobiCoreDesktop.exe"
+    },
+    {
+      "kind": "file-offset-range",
+      "start": 40940808,
+      "end": 40942268
+    }
+  ],
+  "evidence_links": []
+}

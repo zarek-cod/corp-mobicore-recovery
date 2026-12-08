@@ -1,0 +1,651 @@
+2026-12-07 22:20:33 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-07 22:20:33 INFO  (LoggingInitialization) Using log file: <LAB>\laboratory\ghidra\desktop-rcc-headless.log  
+2026-12-07 22:20:33 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-07 22:20:33 INFO  (Preferences) Loading user preferences: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-12-07 22:20:33 INFO  (ClassSearcher) Searching for classes...  
+2026-12-07 22:20:34 INFO  (ClassSearcher) Class search complete (912 ms)  
+2026-12-07 22:20:34 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-07 22:20:34 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-07 22:20:34 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-07 22:20:34 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-07 22:20:35 INFO  (AnalyzeHeadless) Headless startup complete (2706 ms)  
+2026-12-07 22:20:35 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-12-07 22:20:35 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    <LAB>\scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts  
+2026-12-07 22:20:35 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-07 22:20:35 INFO  (HeadlessAnalyzer) Creating project: <LAB>\laboratory\ghidra\MobiCoreDesktopRcc  
+2026-12-07 22:20:35 INFO  (DefaultProject) Creating project: <LAB>\laboratory\ghidra\MobiCoreDesktopRcc  
+2026-12-07 22:20:35 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-07 22:20:35 INFO  (HeadlessAnalyzer)      project: <LAB>\laboratory\ghidra\MobiCoreDesktopRcc  
+2026-12-07 22:20:35 INFO  (HeadlessAnalyzer) IMPORTING: file:///<LAB>/laboratory/extracted/app/MobiCoreDesktop.exe  
+2026-12-07 22:20:37 INFO  (ProgramLoader) Using Loader: Portable Executable (PE)  
+2026-12-07 22:20:37 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:64:default:windows  
+2026-12-07 22:20:37 INFO  (ProgramLoader) Using Library Search Path: [., C:\Windows\SysWOW64, C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin, C:\Windows\Sun\Java\bin, C:\Windows\system32, C:\Windows, %USERPROFILE%\.codex\tmp\arg0-windows\codex-arg0vbEkWb, C:\Program Files\Microsoft MPI\Bin\, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR, C:\Program Files\Git\cmd, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn\, C:\Program Files\Microsoft SQL Server\170\Tools\Binn\, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn\, C:\Program Files\Microsoft SQL Server\170\DTS\Binn\, C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\, C:\Program Files\dotnet\, C:\Program Files\nodejs\, C:\Program Files\GitHub CLI\, %USERPROFILE%\.cargo\bin, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\DenoLand.Deno_Microsoft.Winget.Source_8wekyb3d8bbwe, %USERPROFILE%\AppData\Local\Microsoft\WindowsApps, %USERPROFILE%\AppData\Local\Programs\Microsoft VS Code\bin, %USERPROFILE%\.dotnet\tools, %USERPROFILE%\AppData\Local\Python\bin, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg.Essentials_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.0.1-essentials_build\bin, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.0.2-full_build\bin, %USERPROFILE%\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim, %USERPROFILE%\AppData\Roaming\npm, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Links, %USERPROFILE%\AppData\Local\Programs\Ollama, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.NTS.8.2_Microsoft.Winget.Source_8wekyb3d8bbwe, %USERPROFILE%\.vscode\extensions\openai.chatgpt-26.51201.41126-win32-x64\bin\windows-x86_64]  
+2026-12-07 22:20:38 INFO  (TLSDirectory) TLS callbacks at 142052e90  
+2026-12-07 22:20:48 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-12-07 22:20:48 INFO  (TLSDirectory) TLS callbacks at 1801479e0  
+2026-12-07 22:20:48 WARN  (ExportDataDirectory) Invalid or missing function at 18015e3a0  
+2026-12-07 22:20:50 INFO  (TLSDirectory) TLS callbacks at 180399b78  
+2026-12-07 22:20:51 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-12-07 22:20:51 INFO  (TLSDirectory) TLS callbacks at 1800d8948  
+2026-12-07 22:20:51 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-12-07 22:20:56 INFO  (TLSDirectory) TLS callbacks at 1801d53c0  
+2026-12-07 22:20:57 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-12-07 22:20:59 INFO  (TLSDirectory) TLS callbacks at 1800e48a8  
+2026-12-07 22:20:59 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-12-07 22:21:01 INFO  (TLSDirectory) TLS callbacks at 1803a7db0  
+2026-12-07 22:21:08 INFO  (TLSDirectory) TLS callbacks at 18065b1d0  
+2026-12-07 22:21:15 INFO  (TLSDirectory) TLS callbacks at 180111080  
+2026-12-07 22:21:17 INFO  (TLSDirectory) TLS callbacks at 18036bc50  
+2026-12-07 22:21:22 INFO  (TLSDirectory) TLS callbacks at 180352480  
+2026-12-07 22:21:27 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-12-07 22:21:27 INFO  (TLSDirectory) TLS callbacks at 180647f08  
+2026-12-07 22:21:27 WARN  (ExportDataDirectory) Invalid or missing function at 18073165c  
+2026-12-07 22:21:30 WARN  (ExportDataDirectory) Invalid or missing function at 1800d5a7c  
+2026-12-07 22:21:30 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-12-07 22:21:30 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-12-07 22:21:30 WARN  (ExportDataDirectory) Invalid or missing function at 180060384  
+2026-12-07 22:21:30 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-12-07 22:21:31 INFO  (ProgramLoader) Additional info:
+Loading file:///<LAB>/laboratory/extracted/app/MobiCoreDesktop.exe?MD5=317c885c9c1d094158ab175c07b09cc7...
+------------------------------------------------
+
+Searching 36 paths for library ADVAPI32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/advapi32.dll
+Loading file:///C:/Windows/System32/advapi32.dll?MD5=c873ef8fdf02248e9a023dda81c9330b...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\advapi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-DEBUG-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-debug-l1-1-0.dll?MD5=7b02d2689c511f48e9df769720f660a7...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-debug-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-ERRORHANDLING-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-errorhandling-l1-1-0.dll?MD5=55af5fc4961085eccb7e41893b37fee3...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-errorhandling-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-FILE-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-file-l1-1-0.dll?MD5=e8960e69678d58f76e46eefdbde29c5b...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-file-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-FILE-L1-2-2.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-FILE-L2-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-file-l2-1-0.dll?MD5=986dea196c87d3ebcd98b4a6cc113a57...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-file-l2-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-HANDLE-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-handle-l1-1-0.dll?MD5=0f96b4049da61cbba1cd88b4eda3c63b...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-handle-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-HEAP-L2-1-0.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-HEAP-OBSOLETE-L1-1-0.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-INTERLOCKED-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-interlocked-l1-1-0.dll?MD5=266348cdc0eb028764926ff417ee68aa...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-interlocked-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-IO-L1-1-0.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-KERNEL32-LEGACY-L1-1-0.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-LIBRARYLOADER-L1-2-0.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-LOCALIZATION-L1-2-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-localization-l1-2-0.dll?MD5=cad434eecddb052226b199c46ad08600...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-localization-l1-2-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-NAMEDPIPE-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-namedpipe-l1-1-0.dll?MD5=800c1a6977e9c23cf06d0b55bf26e82f...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-namedpipe-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-PROCESSENVIRONMENT-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-processenvironment-l1-1-0.dll?MD5=7526000bef86d9de46212b7d9dc801de...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-processenvironment-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-PROCESSTHREADS-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-processthreads-l1-1-0.dll?MD5=39cd5428fbe23c9b7d422dfac758e02a...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-processthreads-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-PROCESSTHREADS-L1-1-1.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-processthreads-l1-1-1.dll?MD5=3aea434b494a96702803728183f3080a...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-processthreads-l1-1-1.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-PROCESSTHREADS-L1-1-3.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-PROFILE-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-profile-l1-1-0.dll?MD5=8994563adead1e85bb03428c59a231fa...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-profile-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-PSAPI-L1-1-0.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-REGISTRY-L1-1-0.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-STRING-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-string-l1-1-0.dll?MD5=92b8064668a2ddc02c3157676132e35c...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-string-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-SYNCH-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-synch-l1-1-0.dll?MD5=6911aa646a8349fb9bc2219620ebfae7...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-synch-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-SYNCH-L1-2-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-synch-l1-2-0.dll?MD5=86a9edffc4fd8bb7eb520393f3c1c93c...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-synch-l1-2-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-SYNCH-L1-2-1.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-SYSINFO-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-sysinfo-l1-1-0.dll?MD5=5c2c5a7c6544e554d3e66e56f0b3348c...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-sysinfo-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-TIMEZONE-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-core-timezone-l1-1-0.dll?MD5=29f3d87390d3e7661916408a72d8a398...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-timezone-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-TOOLHELP-L1-1-0.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-VERSION-L1-1-0.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CORE-VERSION-L1-1-1.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CRT-CONVERT-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-crt-convert-l1-1-0.dll?MD5=17ad4521aa2164e005723b2973dfb1a3...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-convert-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CRT-ENVIRONMENT-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-crt-environment-l1-1-0.dll?MD5=27e41825eff19802d23e8b20d8a1b5de...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-environment-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CRT-FILESYSTEM-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-crt-filesystem-l1-1-0.dll?MD5=28e09201902a6c8676937f95d23b36b7...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-filesystem-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CRT-HEAP-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-crt-heap-l1-1-0.dll?MD5=ed09c99ccd6b2c38992cf92c56799698...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-heap-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CRT-LOCALE-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-crt-locale-l1-1-0.dll?MD5=c32a3126c06602145e11558326d18bd5...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-locale-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CRT-MATH-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-crt-math-l1-1-0.dll?MD5=272596aaba0f28b422bc66be478d3dc9...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-math-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CRT-RUNTIME-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-crt-runtime-l1-1-0.dll?MD5=c2a743b4915bbe842a93e08f7337e8f6...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-runtime-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CRT-STDIO-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-crt-stdio-l1-1-0.dll?MD5=03230592a6ea3c4b437a72fcd4340f2b...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-stdio-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CRT-STRING-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-crt-string-l1-1-0.dll?MD5=bb71810915223a5eaf540c9e9b65c682...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-string-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CRT-TIME-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-crt-time-l1-1-0.dll?MD5=4e4ba93aac370db7f2753a071a50f772...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-time-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-CRT-UTILITY-L1-1-0.DLL...
+Loading file:///C:/Program Files/Microsoft/jdk-21.0.13.21-hotspot/bin/api-ms-win-crt-utility-l1-1-0.dll?MD5=0794ec553e36bbab080fa4774dc83627...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-utility-l1-1-0.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library API-MS-WIN-SERVICE-MANAGEMENT-L1-1-0.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 36 paths for library AVRT.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/avrt.dll
+Loading file:///C:/Windows/System32/avrt.dll?MD5=d266efc222c431a49215c971cd36a27d...
+[avrt.dll]: failed to create WEVTResource at 1800074b0: Failed to resolve data length for WEVTResource
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\avrt.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library CRYPT32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/crypt32.dll
+Loading file:///C:/Windows/System32/crypt32.dll?MD5=39e61cbe022c5f3aa2b5c5651a643c10...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\crypt32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library D3D11.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/d3d11.dll
+Loading file:///C:/Windows/System32/d3d11.dll?MD5=6c9053ed4cc9af3592f83199ef94de1d...
+Index 4 out of bounds for length 4
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\d3d11.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library D3DCOMPILER_47.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/D3DCompiler_47.dll
+Loading file:///C:/Windows/System32/D3DCompiler_47.dll?MD5=43da3ca0eeeea8f65dc08dbe4b32d592...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\d3dcompiler_47.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library DWMAPI.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/dwmapi.dll
+Loading file:///C:/Windows/System32/dwmapi.dll?MD5=92e524d6a04bbac6844c0c213323660c...
+[dwmapi.dll]: failed to create WEVTResource at 1800289a0: Failed to resolve data length for WEVTResource
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\dwmapi.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library DXGI.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/dxgi.dll
+Loading file:///C:/Windows/System32/dxgi.dll?MD5=461bf16f2f69d189b337287a08d4e8f5...
+[dxgi.dll]: failed to create WEVTResource at 18012ab98: Failed to resolve data length for WEVTResource
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\dxgi.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library GDI32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/gdi32.dll
+Loading file:///C:/Windows/System32/gdi32.dll?MD5=15928ba7f26cf88a9ce75d713a45ce24...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\gdi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library IPHLPAPI.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/IPHLPAPI.DLL
+Loading file:///C:/Windows/System32/IPHLPAPI.DLL?MD5=83dec801c76510408b01f09eb80d7590...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\iphlpapi.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library LIBCRYPTO-3-X64.DLL...
+Loading file:///<LAB>/laboratory/extracted/app/libcrypto-3-x64.dll?MD5=319990961926a6194f8e4cb0bdd76e98...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\libcrypto-3-x64.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library MFPLAT.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/mfplat.dll
+Loading file:///C:/Windows/System32/mfplat.dll?MD5=751f76dface2beb2eeec4ef9e96bf152...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\mfplat.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library MSVCP140.DLL...
+Loading file:///<LAB>/laboratory/extracted/app/msvcp140.dll?MD5=bc88b387cafa556068b5c5d6ff3ccc8f...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\msvcp140.exports
+WARNING: Existing exports file may not be an exact match.
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library MSVCP140_ATOMIC_WAIT.DLL...
+Loading file:///<LAB>/laboratory/extracted/app/msvcp140_atomic_wait.dll?MD5=44aec42494531580bca182b0e2fb19c2...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\msvcp140_atomic_wait.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library NCRYPT.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/ncrypt.dll
+Loading file:///C:/Windows/System32/ncrypt.dll?MD5=99f10061f794c35279f6659cf2a682ee...
+[ncrypt.dll]: failed to create WEVTResource at 18002a4a8: Failed to resolve data length for WEVTResource
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\ncrypt.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library NTDLL.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/ntdll.dll
+Loading file:///C:/Windows/System32/ntdll.dll?MD5=7f642ad44d4b0f8a83462c20a15f402c...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\ntdll.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library OLE32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/ole32.dll
+Loading file:///C:/Windows/System32/ole32.dll?MD5=6e583c8528c48b05be49e08c32b845bf...
+[ole32.dll]: failed to create WEVTResource at 180183740: Failed to resolve data length for WEVTResource
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\ole32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library QT6CORE.DLL...
+Loading file:///<LAB>/laboratory/extracted/app/Qt6Core.dll?MD5=8abf04d16570f8f1ac1f0164cb9affb0...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\qt6core.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library QT6GUI.DLL...
+Loading file:///<LAB>/laboratory/extracted/app/Qt6Gui.dll?MD5=c0ff99887c8473d80bc7cc28db6802b8...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\qt6gui.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library QT6NETWORK.DLL...
+Loading file:///<LAB>/laboratory/extracted/app/Qt6Network.dll?MD5=0bdf25e91f0f10f733a0ec43e667d1ad...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\qt6network.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library QT6QML.DLL...
+Loading file:///<LAB>/laboratory/extracted/app/Qt6Qml.dll?MD5=aab249eb42731ef97108587ca2a828da...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\qt6qml.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library QT6QUICK.DLL...
+Loading file:///<LAB>/laboratory/extracted/app/Qt6Quick.dll?MD5=6af0b82c0052838736a500540aadffa2...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\qt6quick.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library SETUPAPI.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/setupapi.dll
+Loading file:///C:/Windows/System32/setupapi.dll?MD5=b5fbea668c69f2acfad110b674bb110b...
+[setupapi.dll]: failed to create WEVTResource at 18047fe28: Failed to resolve data length for WEVTResource
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\setupapi.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library SHELL32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/shell32.dll
+Loading file:///C:/Windows/System32/shell32.dll?MD5=784a002193b2b2a5641e9590fce95a60...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\shell32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library USER32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/user32.dll
+Loading file:///C:/Windows/System32/user32.dll?MD5=aeb97bef7364da6131d5dffdc65ab4c4...
+[user32.dll]: failed to create WEVTResource at 1800f6a70: Failed to resolve data length for WEVTResource
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\user32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library VCRUNTIME140.DLL...
+Loading file:///<LAB>/laboratory/extracted/app/vcruntime140.dll?MD5=6ca4edb2b52ec46c7fca3fd372ca6c00...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\vcruntime140.exports
+WARNING: Existing exports file may not be an exact match.
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library VCRUNTIME140_1.DLL...
+Loading file:///<LAB>/laboratory/extracted/app/vcruntime140_1.dll?MD5=cd1b08f4930b276ad78853580b76b5c6...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\vcruntime140_1.exports
+WARNING: Existing exports file may not be an exact match.
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library VERSION.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/version.dll
+Loading file:///C:/Windows/System32/version.dll?MD5=0793e3f7fad65b159b5f242400bfc140...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\version.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library WINMM.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/winmm.dll
+Loading file:///C:/Windows/System32/winmm.dll?MD5=c4eaf56c2febc7ae98b60363a348a541...
+[winmm.dll]: failed to create WEVTResource at 180030310: Failed to resolve data length for WEVTResource
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\winmm.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library WINUSB.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/winusb.dll
+Loading file:///C:/Windows/System32/winusb.dll?MD5=e726e46c95dfa4cc73db8ee415bf95a1...
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\winusb.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 36 paths for library WS2_32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/ws2_32.dll
+Loading file:///C:/Windows/System32/ws2_32.dll?MD5=ca63522853695950d08df7f68040a9db...
+[ws2_32.dll]: failed to create WEVTResource at 18006b4b8: Failed to resolve data length for WEVTResource
+Created exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\ws2_32.exports
+Library not saved to project.
+------------------------------------------------
+
+Applying cached symbols from QT6QUICK.DLL
+Applying cached symbols from WS2_32.DLL
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\iphlpapi.exports
+Applying cached symbols from USER32.DLL
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\gdi32.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\d3d11.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\dxgi.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\dwmapi.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\setupapi.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\crypt32.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\ncrypt.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\ntdll.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\d3dcompiler_47.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\mfplat.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\ole32.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\shell32.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\winmm.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-processenvironment-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-file-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-handle-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-errorhandling-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-namedpipe-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-synch-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-processthreads-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-processthreads-l1-1-1.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-sysinfo-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-string-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-synch-l1-2-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-file-l2-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-timezone-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\libcrypto-3-x64.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\qt6qml.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\qt6network.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\qt6gui.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\qt6core.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\advapi32.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\msvcp140.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\msvcp140_atomic_wait.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\avrt.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\winusb.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\version.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\vcruntime140.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\vcruntime140_1.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-runtime-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-heap-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-string-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-math-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-convert-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-environment-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-stdio-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-filesystem-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-time-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-utility-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-crt-locale-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-localization-l1-2-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-interlocked-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-profile-l1-1-0.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\api-ms-win-core-debug-l1-1-0.exports
+Linking the External Programs of 'MobiCoreDesktop.exe' to imported libraries...
+  [QT6QUICK.DLL] -> not found in project
+  [WS2_32.DLL] -> not found in project
+  [IPHLPAPI.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [D3D11.DLL] -> not found in project
+  [DXGI.DLL] -> not found in project
+  [DWMAPI.DLL] -> not found in project
+  [SETUPAPI.DLL] -> not found in project
+  [CRYPT32.DLL] -> not found in project
+  [NCRYPT.DLL] -> not found in project
+  [NTDLL.DLL] -> not found in project
+  [D3DCOMPILER_47.DLL] -> not found in project
+  [MFPLAT.DLL] -> not found in project
+  [OLE32.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [WINMM.DLL] -> not found in project
+  [API-MS-WIN-CORE-PROCESSENVIRONMENT-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-FILE-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-HANDLE-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-ERRORHANDLING-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-NAMEDPIPE-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-SYNCH-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-SYNCH-L1-2-1.DLL] -> not found in project
+  [API-MS-WIN-CORE-PROCESSTHREADS-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-PROCESSTHREADS-L1-1-1.DLL] -> not found in project
+  [API-MS-WIN-CORE-PROCESSTHREADS-L1-1-3.DLL] -> not found in project
+  [API-MS-WIN-CORE-SYSINFO-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-LIBRARYLOADER-L1-2-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-PSAPI-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-STRING-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-TOOLHELP-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-KERNEL32-LEGACY-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-SYNCH-L1-2-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-REGISTRY-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-IO-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-SERVICE-MANAGEMENT-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-VERSION-L1-1-1.DLL] -> not found in project
+  [API-MS-WIN-CORE-VERSION-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-HEAP-L2-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-HEAP-OBSOLETE-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-FILE-L2-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-TIMEZONE-L1-1-0.DLL] -> not found in project
+  [LIBCRYPTO-3-X64.DLL] -> not found in project
+  [QT6QML.DLL] -> not found in project
+  [QT6NETWORK.DLL] -> not found in project
+  [QT6GUI.DLL] -> not found in project
+  [QT6CORE.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [MSVCP140.DLL] -> not found in project
+  [MSVCP140_ATOMIC_WAIT.DLL] -> not found in project
+  [AVRT.DLL] -> not found in project
+  [WINUSB.DLL] -> not found in project
+  [VERSION.DLL] -> not found in project
+  [VCRUNTIME140.DLL] -> not found in project
+  [VCRUNTIME140_1.DLL] -> not found in project
+  [API-MS-WIN-CRT-RUNTIME-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-HEAP-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-STRING-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-MATH-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-CONVERT-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-ENVIRONMENT-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-STDIO-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-FILESYSTEM-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-TIME-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-UTILITY-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CRT-LOCALE-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-LOCALIZATION-L1-2-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-FILE-L1-2-2.DLL] -> not found in project
+  [API-MS-WIN-CORE-INTERLOCKED-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-PROFILE-L1-1-0.DLL] -> not found in project
+  [API-MS-WIN-CORE-DEBUG-L1-1-0.DLL] -> not found in project
+------------------------------------------------
+
+  
+2026-12-07 22:21:31 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-07 22:21:31 INFO  (HeadlessAnalyzer) REPORT: Execute script: GhidraFunctionEvidence.java '<LAB>/laboratory/ghidra/desktop-rcc' '141926ea0'   
+2026-12-07 22:21:31 INFO  (HeadlessAnalyzer) SCRIPT: <LAB>\scripts\GhidraFunctionEvidence.java  
+2026-12-07 22:21:32 INFO  (LocalFileSystem) /MobiCoreDesktop.exe: file created (joels)  
+2026-12-07 22:21:32 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /MobiCoreDesktop.exe (MobiCoreDesktopRcc:/MobiCoreDesktop.exe)  
+2026-12-07 22:21:32 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

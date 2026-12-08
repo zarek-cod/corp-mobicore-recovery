@@ -1,0 +1,20 @@
+{
+  "files": 5594,
+  "bytes": 298234301,
+  "groups": {
+    "app": 5564,
+    "tmp": 30
+  },
+  "comparison": {
+    "same": 5564,
+    "outside_app": 30
+  },
+  "installed_only": [
+    "ios/python/Lib/__phello__/ham/eggs.py",
+    "ios/python/sp/opentelemetry/py.typed",
+    "ios/python/sp/pmd_pytcp/lib/__init__.py",
+    "ios/python/sp/pymobiledevice3/services/__init__.py",
+    "unins000.dat",
+    "unins000.exe"
+  ]
+}

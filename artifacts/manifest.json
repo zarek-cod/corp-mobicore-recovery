@@ -1,0 +1,44 @@
+[
+  {
+    "original": "app/MobiCoreBenchmark.exe",
+    "public": "artifacts/MobiCoreBenchmark.exe",
+    "bytes": 168960,
+    "sha256": "f9d12de11d14a1d1d56122964972a00c8b781247ff1172eafe1d5bcf213719f0"
+  },
+  {
+    "original": "app/MobiCoreUsbDriver.exe",
+    "public": "artifacts/MobiCoreUsbDriver.exe",
+    "bytes": 6749696,
+    "sha256": "25683a7eb360e0cbe8cc87264a0e50a2c111deb32ab9af75f1566e6f11a62869"
+  },
+  {
+    "original": "app/ios/MobiCoreIosBridge.exe",
+    "public": "artifacts/ios/MobiCoreIosBridge.exe",
+    "bytes": 3443200,
+    "sha256": "d3b21665695f67294074358808a5ef24be9faeb05b0219a8585ba821305781ab"
+  },
+  {
+    "original": "app/ios/sidecar/MobiCoreIosSidecar.exe",
+    "public": "artifacts/ios/sidecar/MobiCoreIosSidecar.exe",
+    "bytes": 332800,
+    "sha256": "de07ef2e80113e0b82048f9cda8ab10ae3d9673b3ffa038ccf7495c1d2f27ca6"
+  },
+  {
+    "original": "app/mobicore-cursor.jar",
+    "public": "artifacts/mobicore-cursor.jar",
+    "bytes": 62035,
+    "sha256": "a5e1f3ceddd5f8c79a931c52b76db3dc13968697ce02854ec9d394e16b0eb0e3"
+  },
+  {
+    "original": "app/scrcpy-server.jar",
+    "public": "artifacts/scrcpy-server.jar",
+    "bytes": 733706,
+    "sha256": "deacb991ed2509715160ffdc7907e47b4160eb30d1566217e9047fd5b8850cae"
+  },
+  {
+    "original": "app/mobicore.ico",
+    "public": "artifacts/mobicore.ico",
+    "bytes": 91302,
+    "sha256": "22c6645d29500ed94d6eced67dcc7efd532a59151ba015965b9ee7931eb20d93"
+  }
+]

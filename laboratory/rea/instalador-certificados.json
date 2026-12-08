@@ -1,0 +1,62 @@
+{
+  "delivery": "Resultado de la operación",
+  "evidence_id": "ev_192b6e42f6ae44740320fb4a3121c84fc23c953f743345d1a713f077de03058f",
+  "subject": {
+    "name": "CorpMobiCore-Setup-1.0.2-x64.exe",
+    "digest": {
+      "sha256": "c40705b6d55dc307cbb3cdce057c8b8344fb554aeedcfee0655615b96abe6383"
+    },
+    "local_path": "<LAB>/original/CorpMobiCore-Setup-1.0.2-x64.exe",
+    "format": "pe",
+    "architecture": "x86"
+  },
+  "provider": {
+    "id": "rea-pe-certificates",
+    "name": "REA PE certificate parser",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_pe_certificates",
+  "parameters": {
+    "path": "<LAB>/original/CorpMobiCore-Setup-1.0.2-x64.exe",
+    "max_file_bytes": 100000000,
+    "max_entries": 8
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "artifact": {
+      "path": "<LAB>/original/CorpMobiCore-Setup-1.0.2-x64.exe",
+      "sha256": "c40705b6d55dc307cbb3cdce057c8b8344fb554aeedcfee0655615b96abe6383",
+      "bytes": 91748026
+    },
+    "format": "pe32",
+    "machine": 332,
+    "table": null,
+    "entries": [],
+    "coverage": {
+      "status": "complete",
+      "examined_entries": 0,
+      "certificates": 0
+    },
+    "limitations": [
+      "IMAGE_DIRECTORY_ENTRY_SECURITY is absent. That is not proof the image is unsigned in every catalog or overlay sense.",
+      "This workflow does not verify signatures, certificate chains, timestamps, or Authenticode digest coverage of image bytes."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "IMAGE_DIRECTORY_ENTRY_SECURITY is absent. That is not proof the image is unsigned in every catalog or overlay sense.",
+    "This workflow does not verify signatures, certificate chains, timestamps, or Authenticode digest coverage of image bytes."
+  ],
+  "relationship_coverage": null,
+  "locations": [
+    {
+      "kind": "artifact-path",
+      "path": "<LAB>/original/CorpMobiCore-Setup-1.0.2-x64.exe"
+    }
+  ],
+  "evidence_links": []
+}

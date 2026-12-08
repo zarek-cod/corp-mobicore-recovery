@@ -1,0 +1,10 @@
+Program MobiCoreIosSidecar.exe
+SHA-256 de07ef2e80113e0b82048f9cda8ab10ae3d9673b3ffa038ccf7495c1d2f27ca6
+Procedure 140018bc0 entry
+Recognized functions 477
+Reference 140000128 DATA
+Reference 140025bf4 DATA
+Reference 14001c4c4 DATA
+Reference Entry Point EXTERNAL
+Call 140018bc0 -> 140018a3c FUN_140018a3c
+Call 140018bc0 -> 140018e60 FUN_140018e60

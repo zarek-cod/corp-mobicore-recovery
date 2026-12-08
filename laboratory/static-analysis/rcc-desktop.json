@@ -1,0 +1,788 @@
+{
+  "binary_sha256": "06830236a10b48eb7d560c7817453c57cf465963e708b647be40ceff4a83c4b1",
+  "groups": [
+    {
+      "call": "0x141926dfe",
+      "version": 3,
+      "tree_rva": "0x20cea40",
+      "names_rva": "0x20cea10",
+      "data_rva": "0x20ce670"
+    },
+    {
+      "call": "0x141926ebe",
+      "version": 3,
+      "tree_rva": "0x25d58f0",
+      "names_rva": "0x25d4910",
+      "data_rva": "0x2414990"
+    },
+    {
+      "call": "0x141926efe",
+      "version": 3,
+      "tree_rva": "0x25d6250",
+      "names_rva": "0x25d61e0",
+      "data_rva": "0x25d6180"
+    }
+  ],
+  "resources": [
+    {
+      "resource": ":/MobiCore/qmldir",
+      "file": "0x20cea40/0-1/MobiCore/qmldir",
+      "bytes": 3681,
+      "flags": 1,
+      "record_rva": "0x20ce670",
+      "sha256": "fb67c8fbef1ac4333bfaf83759676db3cd69526b6b335b575962c172a2dc83d2"
+    },
+    {
+      "resource": ":/MobiCore/ui/fonts/BeVietnamPro-Medium.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/ui/fonts/BeVietnamPro-Medium.ttf",
+      "bytes": 135980,
+      "flags": 0,
+      "record_rva": "0x2436de4",
+      "sha256": "b60832bfa0fcd015158112c64d7e3fdad3b0c6287d1823f85a3103636e845268"
+    },
+    {
+      "resource": ":/MobiCore/ui/fonts/BeVietnamPro-Bold.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/ui/fonts/BeVietnamPro-Bold.ttf",
+      "bytes": 140300,
+      "flags": 0,
+      "record_rva": "0x24149d4",
+      "sha256": "7f738fe5c43c8872807b20e2d30d42163618de8a4daf7f48a939adac32c16847"
+    },
+    {
+      "resource": ":/MobiCore/ui/fonts/BeVietnamPro-SemiBold.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/ui/fonts/BeVietnamPro-SemiBold.ttf",
+      "bytes": 136736,
+      "flags": 0,
+      "record_rva": "0x2458114",
+      "sha256": "bd8e27eb02720b9d91e59e4f10a90878643219f25ce6a8d9a4f06a8a88d3bb71"
+    },
+    {
+      "resource": ":/MobiCore/ui/fonts/BeVietnamPro-Regular.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/ui/fonts/BeVietnamPro-Regular.ttf",
+      "bytes": 132948,
+      "flags": 0,
+      "record_rva": "0x2479738",
+      "sha256": "cd1ef6e9d7db28ad5cdb88a65ccbe693870e60d340b791f349d248342b4fe4c3"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/SignInView.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/SignInView.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149b4",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/PhoneTab.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/PhoneTab.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149c4",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/ControlsTab.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/ControlsTab.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149b8",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/SoundTab.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/SoundTab.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149a0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/AboutTab.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/AboutTab.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2414998",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/LanguageTab.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/LanguageTab.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149bc",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/PictureTab.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/PictureTab.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2414994",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/ConnectView.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/ConnectView.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149b0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/VideoView.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/VideoView.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149a8",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/PhoneAndroidSection.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/PhoneAndroidSection.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149d0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/AccountTab.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/AccountTab.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149a4",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/PhoneIosSection.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/PhoneIosSection.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149c8",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/ScreenChoiceView.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/ScreenChoiceView.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149c0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/SettingsModal.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/SettingsModal.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149ac",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/IosConnectPanel.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/IosConnectPanel.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x241499c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/ProAccessGateView.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/views/ProAccessGateView.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x24149cc",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/design/Spacing.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/design/Spacing.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499e90",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/design/I18nCatalog.js",
+      "file": "0x25d58f0/0-1/MobiCore/ui/design/I18nCatalog.js",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499e98",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/design/I18n.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/design/I18n.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499e94",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/design/Typography.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/design/Typography.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ea0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/design/Theme.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/design/Theme.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499e9c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/ProBadge.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/ProBadge.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ed4",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/HexNutButton.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/HexNutButton.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ec4",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/SupportLogSendDialog.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/SupportLogSendDialog.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ea8",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/CutFrame.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/CutFrame.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f1c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/CyberSelectionFrame.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/CyberSelectionFrame.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499eb0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/DeckSectionHeader.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/DeckSectionHeader.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ea4",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingOptionTile.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingOptionTile.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f18",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/PlatformSwitch.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/PlatformSwitch.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f44",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/CrispGearIcon.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/CrispGearIcon.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f38",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/CornerBrackets.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/CornerBrackets.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ef4",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/UnsavedProfileDialog.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/UnsavedProfileDialog.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f04",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/FeatureIssues.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/FeatureIssues.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ef0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingLoadingIndicator.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingLoadingIndicator.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f4c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/KeymapInspector.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/KeymapInspector.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/PlatformOnlyTag.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/PlatformOnlyTag.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f3c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/DeviceChooserDialog.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/DeviceChooserDialog.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f54",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/ModeChip.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/ModeChip.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ecc",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/TacticalBackdrop.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/TacticalBackdrop.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f64",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingAlertCard.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingAlertCard.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499eb8",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/DiagnosticCard.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/DiagnosticCard.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f60",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/IosConflictText.js",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/IosConflictText.js",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f50",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/RightSidebar.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/RightSidebar.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ed8",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingCard.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingCard.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ee0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/ConnectionErrorDialog.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/ConnectionErrorDialog.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f28",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/KeymapToolIcon.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/KeymapToolIcon.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ef8",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/Keycap.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/Keycap.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499efc",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/ProfileLibrary.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/ProfileLibrary.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f5c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/StepRow.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/StepRow.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499eb4",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/HexagonKeyLogo.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/HexagonKeyLogo.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f2c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingSlider.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingSlider.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ee8",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/EditorStrings.js",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/EditorStrings.js",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f34",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/SegmentedTrack.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/SegmentedTrack.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499edc",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingSidebarButton.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingSidebarButton.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ee4",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingTextField.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingTextField.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ec0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingStatusBadge.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingStatusBadge.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f24",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingButton.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingButton.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ebc",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingHeroBanner.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingHeroBanner.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f10",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingStepConnector.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingStepConnector.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ed0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingComboBox.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingComboBox.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f14",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/IosKeymapEditor.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/IosKeymapEditor.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f40",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingSectionCard.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingSectionCard.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f08",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/KeycapOverlayItem.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/KeycapOverlayItem.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499eac",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/DesktopKeymapOverlay.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/DesktopKeymapOverlay.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f48",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingIconButton.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingIconButton.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499eec",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingToggle.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingToggle.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f20",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/GamingStepCircle.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/GamingStepCircle.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499ec8",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/MobiCoreBrandBanner.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/MobiCoreBrandBanner.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f58",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/DiagnosticsOverlay.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/DiagnosticsOverlay.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f30",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/CrispIcon.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/components/CrispIcon.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2499f0c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/ui/Main.qml",
+      "file": "0x25d58f0/0-1/MobiCore/ui/Main.qml",
+      "bytes": 0,
+      "flags": 0,
+      "record_rva": "0x2414990",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "resource": ":/MobiCore/assets/fonts/chakrapetch_normal_700.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fonts/chakrapetch_normal_700.ttf",
+      "bytes": 70140,
+      "flags": 0,
+      "record_rva": "0x2510c15",
+      "sha256": "c9c2ee076c89bce96fe318e91d1ff06f0b5217175373755adb70365a66d4ec64"
+    },
+    {
+      "resource": ":/MobiCore/assets/fonts/chakrapetch_normal_600.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fonts/chakrapetch_normal_600.ttf",
+      "bytes": 70240,
+      "flags": 0,
+      "record_rva": "0x25852c1",
+      "sha256": "b27ff10e18f96386894f25a9e53a3b7c0244a70556461d2a9a99acb3465299fa"
+    },
+    {
+      "resource": ":/MobiCore/assets/fonts/chakrapetch_normal_500.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fonts/chakrapetch_normal_500.ttf",
+      "bytes": 70252,
+      "flags": 0,
+      "record_rva": "0x25b1b75",
+      "sha256": "ba224f677484f7ed6ef4bca2d18a353bccb5a68093e2e35a1502f1c14807f5db"
+    },
+    {
+      "resource": ":/MobiCore/assets/fonts/chakrapetch_italic_400.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fonts/chakrapetch_italic_400.ttf",
+      "bytes": 72512,
+      "flags": 0,
+      "record_rva": "0x24ff0d1",
+      "sha256": "538a743f619494044277806c6a081eaa68e34aaaf222f00e0cb995f99a2857cf"
+    },
+    {
+      "resource": ":/MobiCore/assets/fonts/jetbrainsmono_normal_400.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fonts/jetbrainsmono_normal_400.ttf",
+      "bytes": 112172,
+      "flags": 0,
+      "record_rva": "0x2558a19",
+      "sha256": "44ce4a84f20d60f24539bd0cef11f79c29e38609e0f8adf18551c9794a5d9dc3"
+    },
+    {
+      "resource": ":/MobiCore/assets/fonts/chakrapetch_italic_700.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fonts/chakrapetch_italic_700.ttf",
+      "bytes": 72476,
+      "flags": 0,
+      "record_rva": "0x25c2de5",
+      "sha256": "978a2829338c066144200f2d27b449fd1b006a353b61a00b8b946049c4ad4d6b"
+    },
+    {
+      "resource": ":/MobiCore/assets/fonts/jetbrainsmono_normal_500.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fonts/jetbrainsmono_normal_500.ttf",
+      "bytes": 112204,
+      "flags": 0,
+      "record_rva": "0x2596525",
+      "sha256": "3386a05f6ece969e4537de6be894170d20558e82f7d56c8c5d332972ef172160"
+    },
+    {
+      "resource": ":/MobiCore/assets/fonts/jetbrainsmono_normal_600.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fonts/jetbrainsmono_normal_600.ttf",
+      "bytes": 112160,
+      "flags": 0,
+      "record_rva": "0x253d3f5",
+      "sha256": "df54dbfafba61d4911eb3dab9bba2d20531fb009f01d64dd42fa96ab862584d8"
+    },
+    {
+      "resource": ":/MobiCore/assets/fonts/jetbrainsmono_normal_700.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fonts/jetbrainsmono_normal_700.ttf",
+      "bytes": 112092,
+      "flags": 0,
+      "record_rva": "0x2521e15",
+      "sha256": "a1d92abc6b02a87faed23d98067ab1027e8e95242fd7c9978a072ea383b89d1a"
+    },
+    {
+      "resource": ":/MobiCore/assets/fonts/chakrapetch_normal_400.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fonts/chakrapetch_normal_400.ttf",
+      "bytes": 70260,
+      "flags": 0,
+      "record_rva": "0x2574049",
+      "sha256": "a5466b946c7decc8021748dcde8b25b8a5325539a341ba9fb59307815b28da5d"
+    },
+    {
+      "resource": ":/MobiCore/assets/fonts/jetbrainsmono_italic_400.ttf",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fonts/jetbrainsmono_italic_400.ttf",
+      "bytes": 114960,
+      "flags": 0,
+      "record_rva": "0x24e2fbd",
+      "sha256": "f3ad0f703a734b38b49b3ee2d8121ef2718fba185198c3482e81a618272cb4af"
+    },
+    {
+      "resource": ":/MobiCore/assets/wordmark_transparent.png",
+      "file": "0x25d58f0/0-1/MobiCore/assets/wordmark_transparent.png",
+      "bytes": 17536,
+      "flags": 0,
+      "record_rva": "0x249d7e4",
+      "sha256": "8f0112e4ea8eab9576165f61ec91b9b90f9deb9699d6d6e66fafd3c2e313bec2"
+    },
+    {
+      "resource": ":/MobiCore/assets/freefire_icon.png",
+      "file": "0x25d58f0/0-1/MobiCore/assets/freefire_icon.png",
+      "bytes": 14456,
+      "flags": 0,
+      "record_rva": "0x2499f68",
+      "sha256": "ecc0932728c5db7a16ee5a45c764cc4085d5a898e32c816910e3f00201626b48"
+    },
+    {
+      "resource": ":/MobiCore/assets/fulllogo.png",
+      "file": "0x25d58f0/0-1/MobiCore/assets/fulllogo.png",
+      "bytes": 78070,
+      "flags": 0,
+      "record_rva": "0x24a1c68",
+      "sha256": "bbae835c573672e355b6a6455e95d072a95db4860d332cd9548f10379dcee71b"
+    },
+    {
+      "resource": ":/MobiCore/assets/logoappdesktop.png",
+      "file": "0x25d58f0/0-1/MobiCore/assets/logoappdesktop.png",
+      "bytes": 189015,
+      "flags": 0,
+      "record_rva": "0x24b4d62",
+      "sha256": "8238e2598932c48d6c14675ae7c040f1c60fce74408a0a29b4315495965082a2"
+    },
+    {
+      "resource": ":/MobiCore/ui/views/qmldir",
+      "file": "0x25d6250/0-1/MobiCore/ui/views/qmldir",
+      "bytes": 20,
+      "flags": 0,
+      "record_rva": "0x25d6198",
+      "sha256": "255546196c5627f9584038c7403c84fe127cdd61fafcfc0c81b7ea7d3190d96c"
+    },
+    {
+      "resource": ":/MobiCore/ui/design/qmldir",
+      "file": "0x25d6250/0-1/MobiCore/ui/design/qmldir",
+      "bytes": 20,
+      "flags": 0,
+      "record_rva": "0x25d61b0",
+      "sha256": "255546196c5627f9584038c7403c84fe127cdd61fafcfc0c81b7ea7d3190d96c"
+    },
+    {
+      "resource": ":/MobiCore/ui/components/qmldir",
+      "file": "0x25d6250/0-1/MobiCore/ui/components/qmldir",
+      "bytes": 20,
+      "flags": 0,
+      "record_rva": "0x25d61c8",
+      "sha256": "255546196c5627f9584038c7403c84fe127cdd61fafcfc0c81b7ea7d3190d96c"
+    },
+    {
+      "resource": ":/MobiCore/ui/qmldir",
+      "file": "0x25d6250/0-1/MobiCore/ui/qmldir",
+      "bytes": 20,
+      "flags": 0,
+      "record_rva": "0x25d6180",
+      "sha256": "255546196c5627f9584038c7403c84fe127cdd61fafcfc0c81b7ea7d3190d96c"
+    }
+  ]
+}

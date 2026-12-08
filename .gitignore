@@ -1,0 +1,11 @@
+/original/
+/dependencies/
+/laboratory/extracted/
+/laboratory/installed-reference/
+/laboratory/ghidra/*.gpr
+/laboratory/ghidra/*.rep/
+/CorpMobiCore-Setup-*.exe
+__pycache__/
+*.pyc
+.env
+.env.*

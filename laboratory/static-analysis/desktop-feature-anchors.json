@@ -1,0 +1,140 @@
+[
+  {
+    "feature": "license_manager",
+    "text": "LicenseManager",
+    "encoding": "ascii",
+    "file_offsets": [
+      "0x274cc57"
+    ]
+  },
+  {
+    "feature": "activate",
+    "text": "activateLicenseKey",
+    "encoding": "ascii",
+    "file_offsets": [
+      "0x206230b",
+      "0x2062328"
+    ]
+  },
+  {
+    "feature": "hwid_ui",
+    "text": "copyHwidToClipboard",
+    "encoding": "ascii",
+    "file_offsets": [
+      "0x206233b"
+    ]
+  },
+  {
+    "feature": "redeem",
+    "text": "/api/v1/licenses/redeem",
+    "encoding": "utf-16-le",
+    "file_offsets": [
+      "0x20b6510"
+    ]
+  },
+  {
+    "feature": "storage_error",
+    "text": "Could not save local license certificate.",
+    "encoding": "ascii",
+    "file_offsets": [
+      "0x2099048"
+    ]
+  },
+  {
+    "feature": "signature_error",
+    "text": "Invalid license certificate signature",
+    "encoding": "ascii",
+    "file_offsets": [
+      "0x20993b8"
+    ]
+  },
+  {
+    "feature": "ed25519",
+    "text": "Ed25519",
+    "encoding": "utf-16-le",
+    "file_offsets": [
+      "0x210f19c",
+      "0x2119dcc",
+      "0x212917c",
+      "0x21325e4",
+      "0x214286c",
+      "0x214c746",
+      "0x2329e46",
+      "0x2329eb4",
+      "0x2329f64",
+      "0x2329fe6",
+      "0x23e02f0",
+      "0x23e036c",
+      "0x26074f2"
+    ]
+  },
+  {
+    "feature": "license_format",
+    "text": "MCORE-XXXX-XXXX-XXXX",
+    "encoding": "utf-16-le",
+    "file_offsets": [
+      "0x210f722",
+      "0x2119c84",
+      "0x2129652",
+      "0x2142d46",
+      "0x232968e",
+      "0x23296c4",
+      "0x2329722",
+      "0x232977e",
+      "0x23e17fe",
+      "0x23e1852"
+    ]
+  },
+  {
+    "feature": "android_server",
+    "text": "scrcpy-server",
+    "encoding": "ascii",
+    "file_offsets": [
+      "0x20c90f7",
+      "0x20c912c"
+    ]
+  },
+  {
+    "feature": "winusb",
+    "text": "WinUsb_Initialize",
+    "encoding": "ascii",
+    "file_offsets": [
+      "0x20c4df8",
+      "0x2720982"
+    ]
+  },
+  {
+    "feature": "ios_transport",
+    "text": "QuickTime",
+    "encoding": "utf-16-le",
+    "file_offsets": [
+      "0x211afdc",
+      "0x2133592",
+      "0x214d7dc",
+      "0x23137c2",
+      "0x231387a"
+    ]
+  },
+  {
+    "feature": "usbmux",
+    "text": "usbmuxd",
+    "encoding": "utf-16-le",
+    "file_offsets": [
+      "0x260c7f0"
+    ]
+  },
+  {
+    "feature": "lockdown",
+    "text": "lockdown",
+    "encoding": "utf-16-le",
+    "file_offsets": [
+      "0x260bbcc",
+      "0x260bbf2",
+      "0x260bc2a",
+      "0x260c83e",
+      "0x260e75a",
+      "0x260e7f8",
+      "0x260e8ae"
+    ]
+  }
+]

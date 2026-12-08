@@ -1,0 +1,10 @@
+{
+  "delivery": "Resultado de la operación",
+  "result": {
+    "path": "<LAB>\\laboratory\\installed-reference\\MobiCoreDesktop.exe",
+    "format": "pe",
+    "kind": "executable",
+    "sha256": "06830236a10b48eb7d560c7817453c57cf465963e708b647be40ceff4a83c4b1",
+    "architecture": "x86_64"
+  }
+}

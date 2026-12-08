@@ -1,0 +1,75 @@
+module MobiCore
+typeinfo MobiCoreDesktop.qmltypes
+prefer :/MobiCore/
+Main 1.0 ui/Main.qml
+singleton Theme 1.0 ui/design/Theme.qml
+singleton Typography 1.0 ui/design/Typography.qml
+singleton Spacing 1.0 ui/design/Spacing.qml
+singleton I18n 1.0 ui/design/I18n.qml
+I18nCatalog 1.0 ui/design/I18nCatalog.js
+CutFrame 1.0 ui/components/CutFrame.qml
+Keycap 1.0 ui/components/Keycap.qml
+HexNutButton 1.0 ui/components/HexNutButton.qml
+ModeChip 1.0 ui/components/ModeChip.qml
+StepRow 1.0 ui/components/StepRow.qml
+PlatformSwitch 1.0 ui/components/PlatformSwitch.qml
+DeviceChooserDialog 1.0 ui/components/DeviceChooserDialog.qml
+IosKeymapEditor 1.0 ui/components/IosKeymapEditor.qml
+PlatformOnlyTag 1.0 ui/components/PlatformOnlyTag.qml
+GamingButton 1.0 ui/components/GamingButton.qml
+GamingIconButton 1.0 ui/components/GamingIconButton.qml
+GamingCard 1.0 ui/components/GamingCard.qml
+GamingOptionTile 1.0 ui/components/GamingOptionTile.qml
+GamingToggle 1.0 ui/components/GamingToggle.qml
+GamingSlider 1.0 ui/components/GamingSlider.qml
+GamingStepCircle 1.0 ui/components/GamingStepCircle.qml
+GamingStepConnector 1.0 ui/components/GamingStepConnector.qml
+GamingStatusBadge 1.0 ui/components/GamingStatusBadge.qml
+GamingSidebarButton 1.0 ui/components/GamingSidebarButton.qml
+GamingHeroBanner 1.0 ui/components/GamingHeroBanner.qml
+GamingSectionCard 1.0 ui/components/GamingSectionCard.qml
+GamingAlertCard 1.0 ui/components/GamingAlertCard.qml
+DiagnosticCard 1.0 ui/components/DiagnosticCard.qml
+FeatureIssues 1.0 ui/components/FeatureIssues.qml
+DiagnosticsOverlay 1.0 ui/components/DiagnosticsOverlay.qml
+GamingLoadingIndicator 1.0 ui/components/GamingLoadingIndicator.qml
+HexagonKeyLogo 1.0 ui/components/HexagonKeyLogo.qml
+CrispGearIcon 1.0 ui/components/CrispGearIcon.qml
+CrispIcon 1.0 ui/components/CrispIcon.qml
+KeymapToolIcon 1.0 ui/components/KeymapToolIcon.qml
+MobiCoreBrandBanner 1.0 ui/components/MobiCoreBrandBanner.qml
+CornerBrackets 1.0 ui/components/CornerBrackets.qml
+CyberSelectionFrame 1.0 ui/components/CyberSelectionFrame.qml
+TacticalBackdrop 1.0 ui/components/TacticalBackdrop.qml
+GamingTextField 1.0 ui/components/GamingTextField.qml
+GamingComboBox 1.0 ui/components/GamingComboBox.qml
+DesktopKeymapOverlay 1.0 ui/components/DesktopKeymapOverlay.qml
+KeymapInspector 1.0 ui/components/KeymapInspector.qml
+ProfileLibrary 1.0 ui/components/ProfileLibrary.qml
+UnsavedProfileDialog 1.0 ui/components/UnsavedProfileDialog.qml
+SupportLogSendDialog 1.0 ui/components/SupportLogSendDialog.qml
+ConnectionErrorDialog 1.0 ui/components/ConnectionErrorDialog.qml
+IosConflictText 1.0 ui/components/IosConflictText.js
+RightSidebar 1.0 ui/components/RightSidebar.qml
+KeycapOverlayItem 1.0 ui/components/KeycapOverlayItem.qml
+ProBadge 1.0 ui/components/ProBadge.qml
+DeckSectionHeader 1.0 ui/components/DeckSectionHeader.qml
+SegmentedTrack 1.0 ui/components/SegmentedTrack.qml
+ConnectView 1.0 ui/views/ConnectView.qml
+IosConnectPanel 1.0 ui/views/IosConnectPanel.qml
+PhoneIosSection 1.0 ui/views/PhoneIosSection.qml
+VideoView 1.0 ui/views/VideoView.qml
+SignInView 1.0 ui/views/SignInView.qml
+ProAccessGateView 1.0 ui/views/ProAccessGateView.qml
+ScreenChoiceView 1.0 ui/views/ScreenChoiceView.qml
+SettingsModal 1.0 ui/views/SettingsModal.qml
+PictureTab 1.0 ui/views/PictureTab.qml
+ControlsTab 1.0 ui/views/ControlsTab.qml
+SoundTab 1.0 ui/views/SoundTab.qml
+PhoneTab 1.0 ui/views/PhoneTab.qml
+PhoneAndroidSection 1.0 ui/views/PhoneAndroidSection.qml
+AccountTab 1.0 ui/views/AccountTab.qml
+LanguageTab 1.0 ui/views/LanguageTab.qml
+AboutTab 1.0 ui/views/AboutTab.qml
+EditorStrings 1.0 ui/components/EditorStrings.js
+

@@ -1,0 +1,45 @@
+Corp. MobiCore
+Copyright (c) 2026 Corp. MobiCore. All rights reserved.
+
+This product includes software developed by the Corp. MobiCore and
+third-party open source components as detailed below.
+
+===============================================================================
+1. scrcpy (Display and control your Android device)
+Copyright (C) 2018-2026 Genymobile
+Licensed under the Apache License, Version 2.0 (the "License");
+You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
+===============================================================================
+
+===============================================================================
+2. Android Debug Bridge (ADB) & Android Open Source Project (AOSP)
+Copyright (C) 2005-2026 The Android Open Source Project, Google LLC
+Licensed under the Apache License, Version 2.0 (the "License");
+You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
+===============================================================================
+
+===============================================================================
+3. Android Jetpack (Compose, Room, Lifecycle, Core-KTX)
+Copyright (C) 2020-2026 The Android Open Source Project, Google LLC
+Licensed under the Apache License, Version 2.0 (the "License");
+You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
+===============================================================================
+
+===============================================================================
+4. Python 3.12 & Python Software Foundation
+Copyright (c) 2001-2026 Python Software Foundation. All rights reserved.
+Licensed under the PSF License Agreement.
+===============================================================================
+
+===============================================================================
+5. Curve25519 / RFC 7748 Key Exchange
+Pure mathematical implementation based on RFC 7748 by A. Langley et al.
+Released into the Public Domain / MIT License.
+===============================================================================
+
+===============================================================================
+6. Inno Setup 6
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Licensed under the Inno Setup License.
+===============================================================================

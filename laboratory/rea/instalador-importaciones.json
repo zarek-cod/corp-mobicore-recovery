@@ -1,0 +1,142 @@
+{
+  "delivery": "Resumen con conteo por biblioteca y funciones seleccionadas",
+  "evidence_id": "ev_7326b094571818719e5d4bab89fa92a053bbf0966e53cf5b44ad478ca0732770",
+  "subject": {
+    "name": "CorpMobiCore-Setup-1.0.2-x64.exe",
+    "digest": {
+      "sha256": "c40705b6d55dc307cbb3cdce057c8b8344fb554aeedcfee0655615b96abe6383"
+    },
+    "local_path": "<LAB>/original/CorpMobiCore-Setup-1.0.2-x64.exe",
+    "format": "pe",
+    "architecture": "x86"
+  },
+  "provider": {
+    "id": "rea-pe-imports",
+    "name": "REA PE import parser",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_pe_imports",
+  "parameters": {
+    "path": "<LAB>/original/CorpMobiCore-Setup-1.0.2-x64.exe",
+    "max_file_bytes": 100000000,
+    "max_dlls": 256,
+    "max_functions": 8192
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "artifact": {
+      "path": "<LAB>/original/CorpMobiCore-Setup-1.0.2-x64.exe",
+      "sha256": "c40705b6d55dc307cbb3cdce057c8b8344fb554aeedcfee0655615b96abe6383",
+      "bytes": 91748026
+    },
+    "format": "pe32",
+    "machine": 332,
+    "bits": 32,
+    "architecture": "386",
+    "import_directory": {
+      "rva": 782336,
+      "size": 4200,
+      "locations": [
+        {
+          "offset": 743424,
+          "bytes": 120
+        }
+      ]
+    },
+    "delay_import_directory": {
+      "rva": 790528,
+      "size": 420,
+      "locations": [
+        {
+          "offset": 748032,
+          "bytes": 128
+        }
+      ]
+    },
+    "imports": [
+      {
+        "name": "kernel32.dll",
+        "count": 105,
+        "selected_functions": []
+      },
+      {
+        "name": "comctl32.dll",
+        "count": 1,
+        "selected_functions": []
+      },
+      {
+        "name": "user32.dll",
+        "count": 16,
+        "selected_functions": []
+      },
+      {
+        "name": "oleaut32.dll",
+        "count": 15,
+        "selected_functions": []
+      },
+      {
+        "name": "advapi32.dll",
+        "count": 13,
+        "selected_functions": []
+      }
+    ],
+    "delay_imports": [
+      {
+        "name": "kernel32.dll",
+        "count": 1
+      },
+      {
+        "name": "user32.dll",
+        "count": 1
+      },
+      {
+        "name": "kernel32.dll",
+        "count": 1
+      }
+    ],
+    "imphash": {
+      "algorithm": "pefile",
+      "md5": "88016fcdef7f227c62171d0afad9aae4",
+      "reason": null
+    },
+    "coverage": {
+      "status": "complete",
+      "reason": null,
+      "examined_dlls": 8,
+      "imports": 150,
+      "delay_imports": 3
+    },
+    "issues": [],
+    "limitations": [
+      "Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.",
+      "Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.",
+    "Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved."
+  ],
+  "relationship_coverage": null,
+  "locations": [
+    {
+      "kind": "artifact-path",
+      "path": "<LAB>/original/CorpMobiCore-Setup-1.0.2-x64.exe"
+    },
+    {
+      "kind": "file-offset-range",
+      "start": 743424,
+      "end": 743544
+    },
+    {
+      "kind": "file-offset-range",
+      "start": 748032,
+      "end": 748160
+    }
+  ],
+  "evidence_links": []
+}

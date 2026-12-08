@@ -1,0 +1,9 @@
+# Alcance de la publicación
+
+El repositorio conserva la investigación de Corp. MobiCore 1.0.2, la evidencia técnica, los scripts, los recursos recuperados y los auxiliares identificados en el [manifiesto de binarios](artifacts/manifest.json). Es una referencia para revisión técnica. La compilación editable del producto completo permanece como trabajo de recuperación.
+
+En GitHub se publicaron las 71 unidades QV4 completas y los recursos del escritorio, con excepción de `freefire_icon.png`, cuyo derecho de redistribución no se documentó. Las tipografías Be Vietnam Pro, Chakra Petch y JetBrains Mono se acompañan de sus licencias OFL. [Avisos y licencias](notices/) · [Inventario de recursos y hashes](laboratory/static-analysis/rcc-desktop.json)
+
+El instalador completo, el ejecutable de escritorio que incorpora el icono de Free Fire, los controladores y servicios propietarios de Apple, la copia instalada, las herramientas externas y las bases de datos originales de Ghidra quedan en el laboratorio local. Las dependencias restantes se identifican en el inventario, con sus fuentes oficiales cuando se conocen. Los diagnósticos publicados usan rutas de laboratorio y de perfil sin identificar el usuario de Windows. [Inventario de la carga útil](laboratory/static-analysis/payload-sha256.csv) · [Dependencias y fuentes oficiales](documentation/06_REPOSITORIOS_IDENTIFICADOS.md) · [Términos de Apple para iTunes en Windows](https://www.apple.com/legal/sla/docs/iTunesForWindows.pdf)
+
+Los JAR publicados conservan los bytes de la carga útil de la versión 1.0.2. El servidor de scrcpy coincide con el artefacto oficial de la versión 4.1. La relación entre el JAR de cursor y scrcpy está documentada a nivel de tipos DEX. [Evidencia de procedencia](laboratory/static-analysis/scrcpy-upstream.json) · [Aviso del producto](notices/NOTICE-distribucion.txt) · [Licencia de scrcpy](notices/scrcpy-Apache-2.0.txt)

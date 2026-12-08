@@ -11,8 +11,11 @@ __pycache__/
 .env.*
 /reconstructed-source/out/
 /reconstructed-source/dist/
+/reconstructed-source/tools/SandboxObserver/bin/
+/reconstructed-source/tools/SandboxObserver/obj/
 /.phase2-local/
 *.pem
 *.devlic
+issuer.pass
 *.pfx
 *.p12

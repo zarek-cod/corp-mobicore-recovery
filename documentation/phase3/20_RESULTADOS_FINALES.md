@@ -1,0 +1,11 @@
+# 20 · Resultado de la fase 3
+
+Corp. MobiCore 1.0.2 está preservado como instalador intacto, conjunto de binarios, recursos y contratos recuperables. Se confirmó la identidad de las dos copias del instalador, se extrajeron 5 598 archivos de su payload y se recuperó el bloque `[Code]` compilado de Inno Setup. La identidad binaria del servidor Android con scrcpy 4.1 y de 21 DLL Qt con el SDK se verificó mediante SHA-256.
+
+La búsqueda forense cubrió 220 476 entradas, 12 clones adicionales y 17 repositorios GitHub autorizados. Conservó 20 preferencias de escritorio en el laboratorio. Continúan pendientes el proyecto fuente del Desktop, sus PDB, el repositorio propietario de Bridge y Sidecar, el ISS original y el acceso al emisor de licencias. Los respaldos fuera de las fuentes accesibles y la recuperación sectorial dependen de otras copias o de una imagen verificable. [01 · Recuperación forense](01_RECUPERACION_FORENSE.md) · [03 · Código fuente y símbolos](03_CODIGO_FUENTE_ORIGINAL.md)
+
+Se catalogaron 23 823 funciones Desktop y 11 102 Bridge. Se recuperaron también los contratos de 13 metaobjetos Qt, la representación de 71 unidades QV4 y el DEX personalizado del cursor. Qt 6.8.3 verificó 146 propiedades al recompilar tres módulos reconstruidos. La evidencia estática expuso la inicialización D3D11/Media Foundation, la enumeración de audio Windows y el registro y despacho de Raw Input. [04 · C++](04_ANALISIS_CPP.md) · [06 · QML](06_RECUPERACION_QML.md) · [09 · Android](09_MOTOR_ANDROID_ORIGINAL.md)
+
+El rechazo `STATUS_NOT_CAPABLE` observado al invocar los auxiliares sin argumentos proviene de los validadores de arranque de los dos programas. En el iPhone 16 Pro Max, Windows confirmó el transporte USB y Lockdown abrió una sesión de confianza. El acceso legítimo al Desktop y su lanzamiento autenticado de los auxiliares siguen pendientes. Esas condiciones impiden verificar de extremo a extremo vídeo, audio y control en el original. [07 · Motor iOS](07_MOTOR_IOS_ORIGINAL.md) · [11 · IPC](11_CONTRATOS_IPC.md) · [17 · Pruebas físicas](17_PRUEBAS_FISICAS.md)
+
+La compilación de los componentes originales depende de recuperar sus fuentes o artefactos suficientes. La validación disponible cubre los extractores, las comparaciones de hashes y la recompilación parcial de los módulos QML. [19 · Matriz de recuperación](19_MATRIZ_DE_RECUPERACION.md)

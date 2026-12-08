@@ -1,5 +1,7 @@
 # Corp. MobiCore 1.0.2
 
+La fase 3 investiga y preserva el cliente original 1.0.2. Reúne los [20 informes de fase 3](documentation/phase3/README.md), [la matriz de recuperación](documentation/phase3/19_MATRIZ_DE_RECUPERACION.md) y [tres módulos QML recuperados](recovered-source/phase3-qml).
+
 Primera entrega de investigación técnica, 7 de diciembre de 2026. El paquete se extrajo por completo sin ejecutar el instalador. La aplicación de escritorio es un PE x64 con C++ y Qt Quick/QML 6.8.3. Se recuperaron recursos y unidades compiladas de la interfaz. El proyecto fuente editable y la activación legítima de la versión publicada siguen pendientes.
 
 La fase 2 incorpora un cliente Qt reconstruido, una autoridad propia de desarrollo, pruebas y nuevas evidencias. [Proyecto de reconstrucción](reconstructed-source/README.md) · [Resultados de fase 2](documentation/12_FASE_2_AVANCES.md) · [Descargas para Windows x64](https://github.com/zarek-cod/corp-mobicore-recovery/releases/tag/recovery-v0.2.0)

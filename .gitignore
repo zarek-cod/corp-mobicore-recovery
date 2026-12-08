@@ -15,6 +15,17 @@ __pycache__/
 /reconstructed-source/tools/SandboxObserver/bin/
 /reconstructed-source/tools/SandboxObserver/obj/
 /.phase2-local/
+/.phase3-local/
+/forensic-recovery/
+/original-binaries/
+/original-source/
+/recovered-source/*
+!/recovered-source/phase3-qml/
+/recovered-source/phase3-qml/*
+!/recovered-source/phase3-qml/Theme.qml
+!/recovered-source/phase3-qml/Typography.qml
+!/recovered-source/phase3-qml/Spacing.qml
+/laboratory/phase3/
 *.pem
 *.devlic
 issuer.pass

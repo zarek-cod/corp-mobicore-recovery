@@ -1,6 +1,6 @@
 # Fase 2 · Avances y bloqueos
 
-**Rama local** `recovery/phase-2-advanced`. El cliente de desarrollo, las herramientas y las pruebas están en [reconstructed-source](../reconstructed-source/README.md). Los resultados detallados, instaladores de herramientas y material sensible del análisis permanecen en `MI PROYECTO IOS/laboratory/phase2` y `MI PROYECTO IOS/dependencies/phase2`.
+**Rama** `recovery/phase-2-advanced`. El cliente de desarrollo, las herramientas y las pruebas están en `reconstructed-source`. Los resultados detallados y el material sensible del análisis permanecen en el laboratorio local. [Proyecto](../reconstructed-source/README.md) · [Versión descargable](https://github.com/zarek-cod/corp-mobicore-recovery/releases/tag/recovery-v0.2.0)
 
 La compilación x64 pasó las dos suites de CTest. Se verificó la concesión de desarrollo del propietario sin conexión y el arranque desbloqueado desde el paquete instalado en un directorio de prueba. El ZIP local `MobiCoreRecovery-0.2.0-win-x64.zip` incluye el ejecutable, sus dependencias, un instalador de PowerShell y el manifiesto de SHA-256. La captura `mobicore-recovery-unlocked.png` corresponde a ese ejecutable.
 

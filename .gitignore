@@ -9,3 +9,10 @@ __pycache__/
 *.pyc
 .env
 .env.*
+/reconstructed-source/out/
+/reconstructed-source/dist/
+/.phase2-local/
+*.pem
+*.devlic
+*.pfx
+*.p12

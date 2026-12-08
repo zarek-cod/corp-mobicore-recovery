@@ -1,0 +1,19 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "windows-release",
+      "displayName": "Windows x64 · Qt 6.8.3 · MSVC",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/windows-release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_PREFIX_PATH": "$env{MOBICORE_QT_PREFIX}",
+        "MOBICORE_CRYPTO_DLL": "$env{MOBICORE_CRYPTO_DLL}",
+        "Python3_EXECUTABLE": "$env{MOBICORE_PYTHON}"
+      }
+    }
+  ],
+  "buildPresets": [{ "name": "windows-release", "configurePreset": "windows-release" }],
+  "testPresets": [{ "name": "windows-release", "configurePreset": "windows-release", "output": { "outputOnFailure": true } }]
+}

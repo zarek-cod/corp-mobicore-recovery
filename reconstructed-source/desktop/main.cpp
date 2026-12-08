@@ -6,6 +6,7 @@
 #include <QCommandLineParser>
 #include <QDir>
 #include <QFile>
+#include <QFontDatabase>
 #include <QGuiApplication>
 #include <QJsonArray>
 #include <QJsonDocument>
@@ -19,6 +20,8 @@
 #include <QTextStream>
 #include <QTimer>
 #include <QVariant>
+#include <algorithm>
+#include <memory>
 
 class DevAccess final : public QObject {
     Q_OBJECT
@@ -81,11 +84,18 @@ private:
 
 int main(int argc, char *argv[])
 {
-    QGuiApplication app(argc, argv);
+    const bool headless = std::any_of(argv + 1, argv + argc, [](const char *arg) {
+        const QByteArrayView option(arg);
+        return option == "--device-id" || option == "--verify-license" || option == "--parse-adb" ||
+               option == "--import-profile" || option == "--help" || option == "--version";
+    });
+    std::unique_ptr<QCoreApplication> instance;
+    if (headless) instance = std::make_unique<QCoreApplication>(argc, argv);
+    else instance = std::make_unique<QGuiApplication>(argc, argv);
+    QCoreApplication &app = *instance;
     QCoreApplication::setOrganizationName(QStringLiteral("Corp MobiCore"));
     QCoreApplication::setApplicationName(QStringLiteral("MobiCore Recovery"));
     QCoreApplication::setApplicationVersion(QStringLiteral("0.2.0"));
-    QQuickStyle::setStyle(QStringLiteral("Fusion"));
     QCommandLineParser parser;
     parser.addHelpOption();
     parser.addVersionOption();
@@ -114,7 +124,10 @@ int main(int argc, char *argv[])
     }
 
     const auto requested = parser.value(QStringLiteral("data-dir"));
-    const QDir directory(requested.isEmpty() ? QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation) : requested);
+    const QString local = qEnvironmentVariable("LOCALAPPDATA");
+    const QString defaultDirectory = local.isEmpty() ? QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation) :
+        QDir(local).filePath(QStringLiteral("MobiCoreRecoveryDev/workstation"));
+    const QDir directory(requested.isEmpty() ? defaultDirectory : requested);
     if (!QDir().mkpath(directory.absolutePath())) return 2;
     DevAccess access(directory);
     if (parser.isSet(QStringLiteral("cert")) || parser.isSet(QStringLiteral("trust")))
@@ -134,6 +147,11 @@ int main(int argc, char *argv[])
         return saved ? 0 : 2;
     }
 
+    QQuickStyle::setStyle(QStringLiteral("Fusion"));
+    const int fontId = QFontDatabase::addApplicationFont(QStringLiteral(":/mobicore/ui/fonts/BeVietnamPro-Regular.ttf"));
+    QFontDatabase::addApplicationFont(QStringLiteral(":/mobicore/ui/fonts/BeVietnamPro-SemiBold.ttf"));
+    const auto families = QFontDatabase::applicationFontFamilies(fontId);
+    if (!families.isEmpty()) QGuiApplication::setFont(QFont(families.first(), 10));
     DeviceSessions sessions;
     QSettings toolSettings(directory.filePath(QStringLiteral("settings.ini")), QSettings::IniFormat);
     if (toolSettings.contains(QStringLiteral("tools/adb")))
@@ -145,6 +163,10 @@ int main(int argc, char *argv[])
         toolSettings.setValue(QStringLiteral("tools/scrcpy"), sessions.property("scrcpyPath"));
         toolSettings.setValue(QStringLiteral("tools/iosPython"), sessions.property("iosPython"));
     });
+    if (!toolSettings.contains(QStringLiteral("tools/adb")) &&
+        (!qEnvironmentVariableIsEmpty("MOBICORE_ANDROID_TOOLS") || !qEnvironmentVariableIsEmpty("MOBICORE_IOS_PYTHON")))
+        sessions.configureTools(sessions.property("adbPath").toString(), sessions.property("scrcpyPath").toString(),
+                                sessions.property("iosPython").toString());
     sessions.setAllowed(access.granted());
     QObject::connect(&access, &DevAccess::changed, &sessions, [&] { sessions.setAllowed(access.granted()); });
     QQmlApplicationEngine engine;

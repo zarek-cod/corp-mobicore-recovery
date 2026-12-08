@@ -24,6 +24,16 @@ bool isTool(const QString &path)
     const QFileInfo file(path);
     return file.isAbsolute() && file.isFile();
 }
+
+void capDuration(QProcess &process, int milliseconds)
+{
+    QObject::connect(&process, &QProcess::started, &process, [&process, milliseconds] {
+        const auto pid = process.processId();
+        QTimer::singleShot(milliseconds, &process, [&process, pid] {
+            if (process.state() == QProcess::Running && process.processId() == pid) process.kill();
+        });
+    });
+}
 }
 
 DeviceSessions::DeviceSessions(QObject *parent) : QObject(parent)
@@ -35,6 +45,8 @@ DeviceSessions::DeviceSessions(QObject *parent) : QObject(parent)
     iosHelper_ = QDir(QCoreApplication::applicationDirPath()).filePath(QStringLiteral("probe_ios.py"));
     setAndroidStatus(tr("Conecta un dispositivo y autorízalo en Android."));
     setIosStatus(tr("La detección iOS consulta el servicio USB local."));
+    capDuration(command_, 5000);
+    capDuration(ios_, 7000);
 
     connect(&command_, &QProcess::finished, this, [this](int code, QProcess::ExitStatus status) {
         const bool scan = scanning_;
@@ -88,6 +100,19 @@ DeviceSessions::DeviceSessions(QObject *parent) : QObject(parent)
         if (error == QProcess::FailedToStart)
             setIosStatus(tr("No se pudo ejecutar Python para iOS."));
     });
+}
+
+DeviceSessions::~DeviceSessions()
+{
+    for (QProcess *process : {&command_, &stream_, &ios_}) {
+        process->disconnect(this);
+        if (process->state() == QProcess::NotRunning) continue;
+        process->terminate();
+        if (!process->waitForFinished(500)) {
+            process->kill();
+            process->waitForFinished(500);
+        }
+    }
 }
 
 QVariantList DeviceSessions::parseAdbDevices(const QByteArray &output)

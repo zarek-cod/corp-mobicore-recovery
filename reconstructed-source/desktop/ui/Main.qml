@@ -31,12 +31,12 @@ ApplicationWindow {
             anchors.leftMargin: 26
             anchors.rightMargin: 26
             spacing: 20
-            Label {
-                text: "CORP. MOBICORE"
-                color: Theme.accent
-                font.pixelSize: 21
-                font.weight: Font.DemiBold
-                font.letterSpacing: 1.4
+            Image {
+                source: "qrc:/mobicore/assets/wordmark_transparent.png"
+                fillMode: Image.PreserveAspectFit
+                Layout.preferredWidth: 212
+                Layout.preferredHeight: 46
+                Accessible.name: "Corp. MobiCore"
             }
             Label { text: "Compilación de desarrollo"; color: Theme.muted; Layout.fillWidth: true }
             Button { text: "Ajustes"; enabled: devAccess.granted; onClicked: settings.open() }

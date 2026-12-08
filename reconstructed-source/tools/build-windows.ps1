@@ -3,7 +3,8 @@ param(
     [Parameter(Mandatory)][string]$CryptoDll,
     [Parameter(Mandatory)][string]$Python,
     [switch]$Test,
-    [switch]$Package
+    [switch]$Package,
+    [switch]$Rebuild
 )
 $ErrorActionPreference = 'Stop'
 $vswhere = Join-Path ${env:ProgramFiles(x86)} 'Microsoft Visual Studio/Installer/vswhere.exe'
@@ -32,9 +33,11 @@ function Invoke-Checked([string]$program, [string[]]$options) {
 Push-Location (Split-Path -Parent $PSScriptRoot)
 try {
     Invoke-Checked cmake @('--preset', 'windows-release')
-    Invoke-Checked cmake @('--build', '--preset', 'windows-release', '--parallel', '6')
+    $build = @('--build', '--preset', 'windows-release', '--parallel', '6')
+    if ($Rebuild) { $build += '--clean-first' }
+    Invoke-Checked cmake $build
     if ($Test) { Invoke-Checked ctest @('--preset', 'windows-release') }
-    if ($Package) { Invoke-Checked cmake @('--install', 'out/windows-release', '--prefix', 'dist/MobiCoreRecovery') }
+    if ($Package) { Invoke-Checked cmake @('--install', 'out/windows-release', '--prefix', 'dist/MobiCoreRecovery-0.2.0-win-x64') }
 } finally {
     Pop-Location
 }

@@ -118,6 +118,12 @@ class RecoveryIntegration(unittest.TestCase):
         self.assertEqual(smoke.returncode, 0, smoke.stderr)
         self.assertIn(b"qml-ready locked", smoke.stdout)
 
+    def test_cli_device_id_requires_no_platform_plugin(self):
+        env = {**self.env, "QT_QPA_PLATFORM": "no-such-test-platform"}
+        result = subprocess.run([str(EXECUTABLE), "--device-id"], env=env, capture_output=True, timeout=10, check=False)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(result.stdout.strip().decode("ascii"), self.device)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

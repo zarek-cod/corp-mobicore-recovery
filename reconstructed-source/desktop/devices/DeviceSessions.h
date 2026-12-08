@@ -17,6 +17,7 @@ class DeviceSessions final : public QObject {
 
 public:
     explicit DeviceSessions(QObject *parent = nullptr);
+    ~DeviceSessions() override;
     static QVariantList parseAdbDevices(const QByteArray &output);
     QVariantList androidDevices() const { return androidDevices_; }
     QVariantList iosDevices() const { return iosDevices_; }

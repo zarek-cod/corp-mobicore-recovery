@@ -2,6 +2,8 @@
 
 Primera entrega de investigación técnica, 7 de diciembre de 2026. El paquete se extrajo por completo sin ejecutar el instalador. La aplicación de escritorio es un PE x64 con C++ y Qt Quick/QML 6.8.3. Se recuperaron recursos y unidades compiladas de la interfaz. El proyecto fuente editable y la activación legítima de la versión publicada siguen pendientes.
 
+En esta rama de trabajo local, la fase 2 incorpora un cliente Qt reconstruido, una autoridad propia de desarrollo, pruebas y nuevas evidencias. [Proyecto de reconstrucción](reconstructed-source/README.md) · [Resultados de fase 2](documentation/12_FASE_2_AVANCES.md)
+
 Esta edición pública reúne los once informes, los scripts, el código descompilado de muestra, las 71 unidades QV4 y los recursos con procedencia comprobada. Incluye los binarios auxiliares seleccionados de la versión 1.0.2 con su [manifiesto SHA-256](artifacts/manifest.json). Su distribución y sus dependencias se detallan en [Alcance de la publicación](PUBLICACION.md).
 
 ## Informes

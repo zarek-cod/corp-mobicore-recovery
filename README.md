@@ -1,5 +1,7 @@
 # Corp. MobiCore 1.0.2
 
+La [fase 5](documentation/phase5/README.md) recupera cuerpos del motor original de entrada, perfiles, proyección iOS, cursor Android y asistente de instalación. Incluye diez unidades QML adicionales verificadas.
+
 La [fase 4](documentation/phase4/README.md) continúa la recuperación de las fuentes originales con dos instantáneas VSS, 17 unidades QV4 adicionales verificadas tras recompilar y un reensamblado idéntico del Pascal Script del instalador.
 
 La fase 3 investiga y preserva el cliente original 1.0.2. Reúne los [20 informes de fase 3](documentation/phase3/README.md), [la matriz de recuperación](documentation/phase3/19_MATRIZ_DE_RECUPERACION.md) y [tres módulos QML recuperados](recovered-source/phase3-qml).

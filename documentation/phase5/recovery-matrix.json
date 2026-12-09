@@ -1,0 +1,28 @@
+{
+  "product": "Corp. MobiCore 1.0.2",
+  "base": "recovery/phase-4-original-license-restoration",
+  "installer_sha256": "c40705b6d55dc307cbb3cdce057c8b8344fb554aeedcfee0655615b96abe6383",
+  "metrics": {
+    "administrative_artifact_catalogs": {"github_alternate_trees": 28, "actions_items": 139},
+    "desktop_cpp": {"native_bodies_exported": 25, "compiled_test_executables_passed": 3},
+    "ios_bridge": {"types_matched_to_methodtables": 42, "known_assembly_types": 45, "method_addresses": 61, "dotnet_assertions_passed": 29},
+    "sidecar": {"python_dynamic_exports_matched": 4, "usb_devices_detected": 0},
+    "android_cursor": {"original_smali_classes_verified": 41, "java_classes_compared": 11, "original_method_declarations": 252, "java_methods_compared": 34, "identical_instruction_text": 14, "matching_invocation_order": 28},
+    "qml": {"original_units": 71, "normalized_matches": 30, "new_normalized_matches": 10, "partial_candidates": 40, "structural_only": 1, "matching_bindings": 19094, "matching_objects": 5325, "matching_qml_methods": 40},
+    "pascal": {"original_internal_bodies_indexed": 55, "basic_blocks": 381, "additional_editable_routines_compiled": 17, "editable_routines_cumulative": 20},
+    "python_tests_passed": {"phase3": 11, "phase4": 11, "phase5": 9},
+    "physical_mapping_tested": false,
+    "legitimate_access_restored": false,
+    "overall_original_source_recovery_percent": null
+  },
+  "components": {
+    "original_access": {"status": "instalación original verificada; concesión válida y emisor pendientes", "evidence": "01_ACCESO_Y_FORENSE.md"},
+    "desktop_native_mapping": {"status": "conversión de coordenadas, Raw Input y construcción de perfiles recuperadas parcialmente", "evidence": "05_DESKTOP.md"},
+    "desktop_media": {"status": "parametrización WASAPI y selección H.264/HEVC recuperadas; sesión física pendiente", "evidence": "05_DESKTOP.md"},
+    "ios_bridge": {"status": "campos, constructores, proyección y rutas de contactos confirmadas estáticamente; motor completo pendiente", "evidence": "02_IOS.md"},
+    "ios_sidecar": {"status": "integración de CPython localizada; módulos propios y sesión original pendientes", "evidence": "02_IOS.md"},
+    "android_cursor": {"status": "Java parcial recompilado y contrastado con el DEX original", "evidence": "04_ANDROID.md"},
+    "qml": {"status": "30 unidades con coincidencia completa normalizada; interfaz completa en ejecución pendiente", "evidence": "03_QML.md"},
+    "installer": {"status": "17 rutinas nuevas compiladas; ISS histórico completo pendiente", "evidence": "06_PASCAL.md"}
+  }
+}

@@ -9,6 +9,20 @@ from android_cursor_java import compare_methods, method_source, smali_records
 
 
 class TestAndroidCursorJava(unittest.TestCase):
+    def test_method_kinds_exclude_abstract_and_native_from_body_denominator(self):
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "kinds.smali"
+            path.write_text(
+                ".method public abstract waitForConnection()V\n.end method\n"
+                ".method public static native getHandle()J\n.end method\n"
+                ".method public run()V\n    return-void\n.end method\n",
+                encoding="utf-8",
+            )
+            records = smali_records(path)
+        self.assertEqual({name: row["kind"] for name, row in records.items()}, {
+            "waitForConnection()V": "abstract", "getHandle()J": "native", "run()V": "concrete",
+        })
+
     def test_method_delimiters_ignore_braces_in_literals_and_comments(self):
         method = 'public int value() { /* } */ String literal = "{"; if (literal != null) { return 2; } return 1; }'
         text = f"class Demo {{\n{method}\npublic int other() {{return 3;}}\n}}"

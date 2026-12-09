@@ -100,8 +100,9 @@ def smali_records(path):
     for line in path.read_text(encoding="utf-8").splitlines():
         cleaned = line.strip()
         if cleaned.startswith(".method "):
-            current = cleaned.split()[-1]
-            methods[current] = {"instructions": [], "calls": [], "branches": 0, "catch_regions": 0}
+            _, *modifiers, current = cleaned.split()
+            kind = next((kind for kind in ("abstract", "native") if kind in modifiers), "concrete")
+            methods[current] = {"kind": kind, "instructions": [], "calls": [], "branches": 0, "catch_regions": 0}
         elif cleaned == ".end method":
             current = None
         elif current and cleaned and not cleaned.startswith(("#", ".")):
@@ -137,7 +138,7 @@ def write(path, text):
     path.write_text(text, encoding="utf-8")
 
 
-def prepare_sources(baseline, source, fixture):
+def prepare_sources(baseline, source, fixture, include_pointers_state=False):
     full = []
     for relative in VERIFIED_DERIVATIONS:
         original = baseline / PACKAGE / relative
@@ -227,9 +228,28 @@ public abstract class PositionMapper {
         "public static Size getActiveVideoSize()", "public Size getVideoSize()",
     )]
     write(mapper, mapper_header + "\n\n".join([*mapper_methods, map_body]) + "\n}\n")
+    if include_pointers_state:
+        pointers = source / PACKAGE / "control/PointersState.java"
+        raw_pointers = (baseline / PACKAGE / "control/PointersState.java").read_text(encoding="utf-8")
+        # The original allocator exits its fallback scan as soon as b(i) succeeds.
+        lost_exit = "if (b(i)) {\n                            iC = i;\n                        } else"
+        if raw_pointers.count(lost_exit) != 1 or "Method not decompiled" in raw_pointers:
+            raise ValueError("PointersState does not match the expected decompilation")
+        write(pointers, raw_pointers.replace(lost_exit, lost_exit.replace("iC = i;", "iC = i;\n                            break;")))
+        full.append(pointers)
     mapper_state = fixture / PACKAGE / "control/h.java"
     write(mapper_state, """package com.genymobile.scrcpy.control;
 public abstract class h {
+    public static boolean a;
+    public static long[] b;
+    public static boolean[] c;
+    public static float[] d;
+    public static float[] e;
+    public static boolean[] f;
+    public static float[] g;
+    public static float[] h;
+    public static float o;
+    public static float p;
     public static boolean q;
     public static long r;
     public static float t;
@@ -267,7 +287,7 @@ def run(args):
     source, fixtures = output / "java", output / "compile-fixtures"
     classes = output / "classes"
     classes.mkdir(parents=True, exist_ok=True)
-    selected = prepare_sources(args.java_input, source, fixtures)
+    selected = prepare_sources(args.java_input, source, fixtures, include_pointers_state=args.include_pointers_state)
     response = output / "javac.rsp"
     write(response, "\n".join(f'"{path.as_posix()}"' for path in selected) + "\n")
     classpath = os.pathsep.join(map(str, (args.android_jar.resolve(), args.upstream_types.resolve())))
@@ -317,14 +337,19 @@ def run(args):
         before = smali_records(original)
         candidate = new.get(path)
         after = smali_records(candidate) if candidate else {}
-        evidence = compare_methods(before, {method: record for method, record in after.items() if record["instructions"]})
+        concrete = {method: record for method, record in before.items() if record["kind"] == "concrete"}
+        evidence = compare_methods(concrete, {method: record for method, record in after.items() if record["instructions"]})
         report[path] = {
             "original_sha256": digest(original), "original_method_count": len(before),
+            "original_method_kinds": dict(Counter(record["kind"] for record in before.values())),
             "candidate_methods": evidence, "methods_without_candidate": sorted(before.keys() - evidence.keys()),
+            "concrete_methods_without_candidate": sorted(concrete.keys() - evidence.keys()),
         }
     counts = Counter()
     for row in report.values():
         counts["original_methods"] += row["original_method_count"]
+        for kind, count in row["original_method_kinds"].items():
+            counts[f"original_{kind}_methods"] += count
         counts["compared_methods"] += len(row["candidate_methods"])
         counts["classes_with_compared_methods"] += bool(row["candidate_methods"])
         for result in row["candidate_methods"].values():
@@ -345,6 +370,7 @@ def main():
     parser.add_argument("jadx_jar", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--original-jar", type=Path)
+    parser.add_argument("--include-pointers-state", action="store_true")
     run(parser.parse_args())
 
 

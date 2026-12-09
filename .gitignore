@@ -35,6 +35,13 @@ __pycache__/
 !/recovered-source/phase5-cpp/
 !/recovered-source/phase5-pascal/
 !/recovered-source/phase5-qml/
+!/recovered-source/phase6-cpp/
+!/recovered-source/phase6-pascal/
+!/recovered-source/phase6-qml/
+!/recovered-source/phase6-android/
+/laboratory/phase6/
+/tools/phase6/ios-mapper/bin/
+/tools/phase6/ios-mapper/obj/
 /laboratory/phase4/
 /laboratory/phase5/
 /tools/phase5/ios-profile/bin/

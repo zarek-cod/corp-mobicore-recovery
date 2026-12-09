@@ -1,0 +1,33 @@
+{
+  "product": "Corp. MobiCore 1.0.2",
+  "base": "recovery/phase-3-original-restoration",
+  "original_installer_sha256": "c40705b6d55dc307cbb3cdce057c8b8344fb554aeedcfee0655615b96abe6383",
+  "measurements": {
+    "vss_snapshots_reviewed": 2,
+    "historical_entries_enumerated": 346331,
+    "identical_historical_artifact_copies": {"matched": 9, "compared": 10},
+    "qv4_units_with_roundtrip": {"recompiled": 70, "total": 71, "exact_normalized": 20, "partial": 50, "structural_only": 1},
+    "qv4_units_pending_from_phase3": {"total": 68, "exact_normalized": 17, "partial": 50, "structural_only": 1},
+    "qmldata_verified": {"bindings": 18743, "bindings_total": 20208, "objects": 5313, "objects_total": 5458},
+    "cpp_selected_classes": {"classes": 6, "methods": 238, "properties": 132},
+    "ifps_exact_roundtrip": {"matched_bytes": 95154, "total_bytes": 95154, "internal_bodies": 55, "decoded_instructions": 11671},
+    "reconstructed_pascal_procedures_compiled": 3,
+    "cursor_dex_classes_reassembled": {"reassembled": 41, "total": 41},
+    "desktop_sdk_qt_hashes": {"matched": 21, "compared": 21},
+    "overall_source_recovery_percent": null
+  },
+  "components": {
+    "product_source_and_symbols": {"status": "sin localizar", "evidence": "01_FORENSE.md"},
+    "qml": {"status": "recuperación semántica y recompilación parcial", "evidence": "02_QML.md"},
+    "desktop_cpp": {"status": "metadatos tipados, pseudocódigo y predicado editable", "evidence": "03_CPP.md"},
+    "bridge_nativeaot": {"status": "metadatos NativeFormat propios recuperados", "evidence": "04_MOVIL.md"},
+    "sidecar_python": {"status": "versiones y dependencias contrastadas, código propio pendiente", "evidence": "04_MOVIL.md"},
+    "android_cursor": {"status": "DEX reensamblado, Java parcial", "evidence": "04_MOVIL.md"},
+    "installer_pascal": {"status": "bytecode reensamblado idéntico; Pascal editable parcial", "evidence": "05_INSTALADOR.md"},
+    "dependencies": {"status": "manifiesto de versiones y hashes", "evidence": "06_DEPENDENCIAS.md"},
+    "original_activation_and_physical_media_path": {
+      "status": "pendiente de acceso legítimo y sesión original disponible",
+      "evidence": "../phase3/17_PRUEBAS_FISICAS.md"
+    }
+  }
+}

@@ -25,6 +25,14 @@ __pycache__/
 !/recovered-source/phase3-qml/Theme.qml
 !/recovered-source/phase3-qml/Typography.qml
 !/recovered-source/phase3-qml/Spacing.qml
+!/recovered-source/phase4-pascal/
+/recovered-source/phase4-pascal/*
+!/recovered-source/phase4-pascal/InstallerRules.pas
+!/recovered-source/phase4-cpp/
+/recovered-source/phase4-cpp/*
+!/recovered-source/phase4-cpp/CutFramePropertyMath.hpp
+!/recovered-source/phase4-qml/
+/laboratory/phase4/
 /laboratory/phase3/
 *.pem
 *.devlic

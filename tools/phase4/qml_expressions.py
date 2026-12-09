@@ -148,6 +148,11 @@ def lift_path(offset, accumulator, registers, trace, previous_conditions, instru
                 raise UnsupportedExpression
             offset = row["target"]
             continue
+        if opcode == "RecoveredLiteralSelection" and accumulator is not None:
+            yes, no = args["values"]
+            accumulator = Value(f"({accumulator.source} ? {yes} : {no})", accumulator.effects)
+            offset = row["end"]
+            continue
         if opcode in {"JumpFalse", "JumpTrue"} and accumulator is not None:
             if row["target"] <= offset or accumulator.effects != trace:
                 raise UnsupportedExpression
@@ -185,6 +190,9 @@ def lift_path(offset, accumulator, registers, trace, previous_conditions, instru
             registers[args["reg"]] = accumulator
         elif opcode in {"LoadName", "LoadGlobalLookup", "LoadQmlContextPropertyLookup"}:
             accumulator = Value(identifier(field(row)), (offset,))
+            trace += (offset,)
+        elif opcode == "RecoveredTypeofName":
+            accumulator = Value(f"(typeof {identifier(field(row))})", (offset,))
             trace += (offset,)
         elif opcode in {"GetLookup", "LoadProperty"} and accumulator is not None:
             accumulator = Value(member(accumulator, field(row)), (*accumulator.effects, offset))

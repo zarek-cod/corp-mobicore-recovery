@@ -533,7 +533,7 @@ def compare_catalog(before, after, original_maps, candidate_maps):
     }
 
 
-def run(args):
+def run(args, source_renderer=QmlSource, candidate_reader=read_unit):
     definitions = opcode_table(args.header.read_text(encoding="utf-8"))
     metadata = json.loads(args.metadata.read_text(encoding="utf-8"))["units"]
     manifest = []
@@ -546,7 +546,7 @@ def run(args):
         digest = sha256(data).hexdigest()
         if digest != item["sha256"]:
             raise ValueError(f"Original SHA-256 differs for {path}")
-        qv4, original = read_unit(data, definitions)
+        qv4, original = candidate_reader(data, definitions)
         record = {
             "resource": path, "input_sha256": digest, "functions": len(original["functions"]),
             "objects": len(original["objects"]), "bindings": sum(len(o["bindings"]) for o in original["objects"]),
@@ -558,7 +558,9 @@ def run(args):
         record["semantic"] = output.relative_to(args.output).as_posix()
         source_path, compiled = None, None
         exported = {"resource": path, "original_sha256": digest, **original}
-        recovered_program_fields = {"instructions", "expression", "method_body", "blocks", "unwind_sites"}
+        recovered_program_fields = {
+            "instructions", "expression", "method_body", "binding_body", "statement_binding", "blocks", "unwind_sites",
+        }
         exported["functions"] = [
             {key: value for key, value in f.items() if key not in recovered_program_fields}
             if relative.name in RESTRICTED_UNITS or contains_activation(f) else f
@@ -567,7 +569,7 @@ def run(args):
         if relative.name in RESTRICTED_UNITS:
             record["status"] = "structural-only"
         elif relative.suffix == ".qml":
-            source, issues = QmlSource(original).render()
+            source, issues = source_renderer(original).render()
             source_path = args.output / "source" / relative
             source_path.parent.mkdir(parents=True, exist_ok=True)
             source_path.write_text(source, encoding="utf-8")

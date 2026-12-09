@@ -333,7 +333,7 @@ class QmlSource:
         return "\n".join(self.output) + "\n", self.unresolved
 
 
-def normalized_code(function, constants):
+def normalized_code(function, constants, functions=None, parents=()):
     instructions = function["instructions"]
     positions = {row["offset"]: index for index, row in enumerate(instructions)}
     output = []
@@ -345,6 +345,15 @@ def normalized_code(function, constants):
             args["index"] = constants[args["index"]]
         elif op == "MoveConst":
             args["constIndex"] = constants[args["constIndex"]]
+        elif op == "LoadClosure" and functions is not None:
+            index = args.pop("value")
+            if index in parents:
+                raise ValueError("Cyclic QV4 closure reference")
+            closure = functions[index]
+            args["closure"] = (
+                closure["name"], closure["formals"], closure["return_type"],
+                normalized_code(closure, constants, functions, (*parents, index)),
+            )
         if "lookup" in row:
             name = "lookupIndex" if "lookupIndex" in args else "index"
             args[name] = row["lookup"]
@@ -384,7 +393,7 @@ def compare_qml(original, candidate):
                     walk(target, address)
                 elif kind == "script":
                     fn = data["functions"][binding["value_index"]]
-                    record["code"] = normalized_code(fn, data["constants"])
+                    record["code"] = normalized_code(fn, data["constants"], data["functions"])
                 elif "literal" in binding:
                     record["value"] = binding["literal"]
                 bindings[address] = record
@@ -397,7 +406,7 @@ def compare_qml(original, candidate):
                 occurrences["method", name] += 1
                 methods[(*path, ("method", name, occurrence))] = (
                     [(p["name"], p["type"]) for p in fn["formals"]], fn["return_type"],
-                    normalized_code(fn, data["constants"]),
+                    normalized_code(fn, data["constants"], data["functions"]),
                 )
         walk(0, ())
         return declarations, bindings, methods

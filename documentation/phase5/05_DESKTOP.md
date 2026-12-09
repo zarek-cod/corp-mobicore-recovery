@@ -1,0 +1,20 @@
+# 05 · Implementaciones recuperadas del Desktop
+
+Se exportaron cuerpos del `MobiCoreDesktop.exe` original con Ghidra en modo solo lectura. El PE analizado conserva SHA-256 `06830236a10b48eb7d560c7817453c57cf465963e708b647be40ceff4a83c4b1`. Los fragmentos C++ editables aíslan cómputos de las rutinas observadas. Se compilaron con MSVC C++20 y se probaron con entradas sintéticas.
+
+| Área | Evidencia nueva | Código recuperado |
+|---|---|---|
+| `VideoCanvasItem` | `qt_static_metacall` en `0x141926fd0`, `handleWheel` en `0x141a94450` y lector de `hasFrame` en `0x141a947a0`. La pulsación convierte las coordenadas de un `QRectF` a `float`, escala y trunca al píxel, y limita al último píxel. Si una dimensión es cero usa 1080 o 2400 en ese eje. La rueda reduce los deltas a signo e invierte el signo vertical. | [DesktopInput.cpp](../../recovered-source/phase5-cpp/DesktopInput.cpp) |
+| Teclado y ratón Win32 | El despacho en `0x141afdf10` usa las dimensiones del escritorio principal o virtual para `MOUSE_MOVE_ABSOLUTE`. Divide por 65 535, escala por `extent - 1`, retiene la última muestra por dispositivo y anula ambos desplazamientos si algún eje supera 16 384. La ruta de teclado preserva dígitos, convierte letras a minúsculas y traduce el teclado numérico al mismo dígito. | [Prueba de entrada](../../tests/phase5/desktop_input.cpp) · [RAWMOUSE](https://learn.microsoft.com/windows/win32/api/winuser/ns-winuser-rawmouse) |
+| `ProfileWorkspace` | `addTapAt` en `0x141aaaff0` añade a `components` un objeto de siete campos con `type=tap`, `name=Tap`, `binding` vacío, `mode=hold`, `hold=true`, `id` y `pos` limitado a `[0.02, 0.98]`. La transformación X usa bisección de 32 iteraciones en `0x141ae5810` con la proyección de `0x141ad8cb0` cuando el llamador selecciona una escala. `exportProfile` en `0x141ab2300` elige el formato por sufijo `.mobicore`, sensible a mayúsculas. | [DesktopProfiles.cpp](../../recovered-source/phase5-cpp/DesktopProfiles.cpp) |
+| `DeviceRouter` | `0x1418aee00` normaliza `ios` sin distinguir mayúsculas y devuelve `android` en la otra rama. `0x1418af330` reaplica la preferencia y actualiza la selección y la visibilidad cuando cambia la presencia. Se conserva el despacho de propiedad y métodos de `IosDeviceMonitor` en `0x141929310`. | [Prueba de perfiles y selección](../../tests/phase5/desktop_profiles.cpp) |
+| Vídeo | El camino `0x141a99bf0` crea `QSGSimpleTextureNode` y contempla texturas D3D11 y `QImage`. `VideoD3D11RenderNode` en `0x141a96640` consulta destino y comando Qt RHI y delimita comandos externos. El inicializador MF `0x141b145d0` usa HEVC para `hevc` o `h265`, H.264 en su otra rama, y tiene una llamada COM con el CLSID del decodificador H.264. | [DesktopMedia.cpp](../../recovered-source/phase5-cpp/DesktopMedia.cpp) |
+| Audio | Los GUID de `IAudioClient` y `IAudioRenderClient` confluyen en `0x141b4b0b0`. `0x141b4b920` obtiene `IAudioCaptureClient`, configura PCM mono de 48 kHz y 16 bits y registra un evento de captura. Se confirmó el modo compartido y el valor de flags `0x88040000`. | [Prueba de parámetros multimedia](../../tests/phase5/desktop_media.cpp) · [WASAPI](https://learn.microsoft.com/windows/win32/coreaudio/rendering-a-stream) |
+
+`ProfileWorkspace` conserva también los destinos de importación en `0x141ab3020`, carga JSON en `0x141ab0ec0` y validación de macros en `0x141abec40`. Las pruebas del fragmento JSON verifican que se añade el componente y se conservan los campos previos. La ID y el estado de perfil se pasan como datos de entrada del ensayo. Los exportes completos de Ghidra, la comprobación de constantes PE y el registro de compilación se conservan en `laboratory/phase5/cpp` local.
+
+El lector de GUID reporta ubicaciones y transferencias candidatas. Los cuerpos descompilados confirmaron las referencias de H.264, HEVC y WASAPI indicadas arriba. Quedan pendientes la equivalencia funcional y las mediciones con teléfonos. La presencia de FFmpeg en el paquete aporta evidencia de distribución y su uso por una ruta concreta sigue por demostrar.
+
+```powershell
+python tools/phase5/media_guid_refs.py $desktop $evidence
+```

@@ -32,7 +32,13 @@ __pycache__/
 /recovered-source/phase4-cpp/*
 !/recovered-source/phase4-cpp/CutFramePropertyMath.hpp
 !/recovered-source/phase4-qml/
+!/recovered-source/phase5-cpp/
+!/recovered-source/phase5-pascal/
+!/recovered-source/phase5-qml/
 /laboratory/phase4/
+/laboratory/phase5/
+/tools/phase5/ios-profile/bin/
+/tools/phase5/ios-profile/obj/
 /laboratory/phase3/
 *.pem
 *.devlic

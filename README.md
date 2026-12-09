@@ -1,5 +1,7 @@
 # Corp. MobiCore 1.0.2
 
+La [fase 6](documentation/phase6/README.md) verifica código editable adicional de Bridge, Desktop, el cursor Android y el instalador. Recompila tres unidades QML más con coincidencia de bytecode normalizado.
+
 La [fase 5](documentation/phase5/README.md) recupera cuerpos del motor original de entrada, perfiles, proyección iOS, cursor Android y asistente de instalación. Incluye diez unidades QML adicionales verificadas.
 
 La [fase 4](documentation/phase4/README.md) continúa la recuperación de las fuentes originales con dos instantáneas VSS, 17 unidades QV4 adicionales verificadas tras recompilar y un reensamblado idéntico del Pascal Script del instalador.

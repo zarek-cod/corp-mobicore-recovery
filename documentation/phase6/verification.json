@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-09",
+  "original_sha256": {
+    "CorpMobiCore-Setup-1.0.2-x64.exe": "c40705b6d55dc307cbb3cdce057c8b8344fb554aeedcfee0655615b96abe6383",
+    "MobiCoreDesktop.exe": "06830236a10b48eb7d560c7817453c57cf465963e708b647be40ceff4a83c4b1",
+    "MobiCoreUsbDriver.exe": "25683a7eb360e0cbe8cc87264a0e50a2c111deb32ab9af75f1566e6f11a62869",
+    "MobiCoreBenchmark.exe": "f9d12de11d14a1d1d56122964972a00c8b781247ff1172eafe1d5bcf213719f0",
+    "ios/MobiCoreIosBridge.exe": "d3b21665695f67294074358808a5ef24be9faeb05b0219a8585ba821305781ab",
+    "ios/sidecar/MobiCoreIosSidecar.exe": "de07ef2e80113e0b82048f9cda8ab10ae3d9673b3ffa038ccf7495c1d2f27ca6",
+    "mobicore-cursor.jar": "a5e1f3ceddd5f8c79a931c52b76db3dc13968697ce02854ec9d394e16b0eb0e3",
+    "scrcpy-server.jar": "deacb991ed2509715160ffdc7907e47b4160eb30d1566217e9047fd5b8850cae"
+  },
+  "qml": {
+    "summary": {
+      "editable-partial": 37,
+      "editable-exact": 33,
+      "structural-only": 1
+    },
+    "new_exact_candidates": [
+      {
+        "resource": "/MobiCore/ui/components/PlatformSwitch.qml",
+        "input_sha256": "fda42e0108884ca79caed89cc14201143b89fbd2466a2850e1de92260defb5d7",
+        "source_sha256": "fd721a11c321e3d9d385040dda0cae5e2017af400a784f13c4ac5c97a90852e4",
+        "compiled_candidate_sha256": "0d1a829f7317933defccbc4d45ba5e38698a69ea1e3004cefcfe56627f159ec4",
+        "roundtrip": {
+          "objects": 6,
+          "bindings": 30,
+          "methods": 0
+        },
+        "published_source_sha256": "bfd50d17b0b143b61d825aa63a7405a3425b9b4d31c2d00c41406156c87c5a77"
+      },
+      {
+        "resource": "/MobiCore/ui/views/PhoneTab.qml",
+        "input_sha256": "81e1574f9c8a6a2e28a4b473acfb338d8622728ebaa432acf3b7ba55860d90a7",
+        "source_sha256": "235f594db6fd9d86bc013c219fa3c4f04c78cb63b8e0a6ef15cff0c96b3ecafd",
+        "compiled_candidate_sha256": "ed3a5c15e4678064d0b0dd78f061d779ce9d9db2bc7febda24df91a70a8ff8f9",
+        "roundtrip": {
+          "objects": 23,
+          "bindings": 74,
+          "methods": 0
+        },
+        "published_source_sha256": "ce06d023f1da4e2ae0fce683d0271f9b0070ca35903c069dae85b5b9f966deda"
+      },
+      {
+        "resource": "/MobiCore/ui/views/LanguageTab.qml",
+        "input_sha256": "40d7a31876e9f6ea7882c98f924dfd8c7c4b511f16805c106b53a293f2df9182",
+        "source_sha256": "fbe414da0dfbdf0567fea2e3eb0dfde78e93a3d48db42762214273be25a1d053",
+        "compiled_candidate_sha256": "1be24f2264662c90c81a5c73a7aadac4fc64c3e4a967ac4ab6244e1b0e1120fa",
+        "roundtrip": {
+          "objects": 24,
+          "bindings": 94,
+          "methods": 0
+        },
+        "published_source_sha256": "13dce5f7d6de865c28e161939fdd854e3246fb342370663300809ebdf2515431"
+      }
+    ]
+  },
+  "android": {
+    "summary": {
+      "original_classes": 41,
+      "original_methods": 252,
+      "original_concrete_methods": 250,
+      "compared_methods": 42,
+      "classes_with_compared_methods": 12,
+      "identical_method_instructions": 17,
+      "same_ordered_invocations": 34,
+      "original_abstract_methods": 2,
+      "original_native_methods": 0
+    },
+    "provenance": {
+      "jar_sha256": "a5e1f3ceddd5f8c79a931c52b76db3dc13968697ce02854ec9d394e16b0eb0e3",
+      "original_dex_sha256": "a6b3dca7ccbcb0ad8099cc1b3d6d6222e5d1c6eb244cd92004d7b53876cd097b",
+      "same_smali": true
+    },
+    "new_class": {
+      "name": "PointersState",
+      "source_sha256": "f7caad83661d4005d4c1e318c83bf736caf8f74986cab47cf298566f13d27ab8",
+      "original_sha256": "1f854cc3cdb0b62aa45a49dcb0a4d2fde34a3b9a377028e769bbccaa54128616",
+      "original_method_count": 8,
+      "original_method_kinds": {
+        "concrete": 8
+      },
+      "candidate_methods": {
+        "<clinit>()V": {
+          "instruction_text_identical": true,
+          "ordered_invocations_match": true,
+          "invocation_counts_match": true,
+          "branches": [
+            0,
+            0
+          ],
+          "catch_regions": [
+            0,
+            0
+          ]
+        },
+        "<init>()V": {
+          "instruction_text_identical": true,
+          "ordered_invocations_match": true,
+          "invocation_counts_match": true,
+          "branches": [
+            0,
+            0
+          ],
+          "catch_regions": [
+            0,
+            0
+          ]
+        },
+        "a(J)Z": {
+          "instruction_text_identical": false,
+          "ordered_invocations_match": true,
+          "invocation_counts_match": true,
+          "branches": [
+            5,
+            6
+          ],
+          "catch_regions": [
+            0,
+            0
+          ]
+        },
+        "b(I)Z": {
+          "instruction_text_identical": false,
+          "ordered_invocations_match": true,
+          "invocation_counts_match": true,
+          "branches": [
+            3,
+            3
+          ],
+          "catch_regions": [
+            0,
+            0
+          ]
+        },
+        "c(I)I": {
+          "instruction_text_identical": false,
+          "ordered_invocations_match": true,
+          "invocation_counts_match": true,
+          "branches": [
+            8,
+            8
+          ],
+          "catch_regions": [
+            0,
+            0
+          ]
+        },
+        "get(I)Lcom/genymobile/scrcpy/control/Pointer;": {
+          "instruction_text_identical": true,
+          "ordered_invocations_match": true,
+          "invocation_counts_match": true,
+          "branches": [
+            0,
+            0
+          ],
+          "catch_regions": [
+            0,
+            0
+          ]
+        },
+        "getPointerIndex(J)I": {
+          "instruction_text_identical": false,
+          "ordered_invocations_match": false,
+          "invocation_counts_match": true,
+          "branches": [
+            61,
+            59
+          ],
+          "catch_regions": [
+            0,
+            0
+          ]
+        },
+        "update([Landroid/view/MotionEvent$PointerProperties;[Landroid/view/MotionEvent$PointerCoords;)I": {
+          "instruction_text_identical": false,
+          "ordered_invocations_match": false,
+          "invocation_counts_match": true,
+          "branches": [
+            26,
+            27
+          ],
+          "catch_regions": [
+            0,
+            0
+          ]
+        }
+      },
+      "methods_without_candidate": [],
+      "concrete_methods_without_candidate": [],
+      "published_source_sha256": "cbfb2b11338246301733520aa5cbe666ef1e82a4db3395c7ae0424aca2318b2f"
+    }
+  },
+  "pascal": {
+    "ifps_procedures": [
+      {
+        "index": 15,
+        "name": "ISUNDERPROGRAMFILES",
+        "instructions": 82
+      },
+      {
+        "index": 83,
+        "name": "CHECKFREEDISKSPACE",
+        "instructions": 63
+      }
+    ],
+    "compiler": "Inno Setup 6.7.0",
+    "compile_only": true
+  },
+  "sidecar": {
+    "rea_pe_imports_evidence": "ev_35c3e3afc909972b2bc3d3da28d4f2d4c5b149fd02e2e7d495011fdf2b012186",
+    "delayed_dll": "python315.dll",
+    "standard_imports": 105,
+    "delayed_imports": 18
+  },
+  "tests": {
+    "cpp": {
+      "ctest": [
+        "cut_frame_pixels",
+        "video_resource_release"
+      ],
+      "status": "passed"
+    },
+    "csharp": {
+      "managed_assertions": 17,
+      "native_aot_assertions": 17,
+      "native_aot_exe_sha256": "e5830b74985e4185fa2961a813c48baad534dcea72c84b45c59ebf58aa8f7c5c"
+    },
+    "android": {
+      "host_pointer_id_modes_passed": [
+        "default_hardware",
+        "legacy"
+      ]
+    },
+    "python": {
+      "phase3": 11,
+      "phase4": 11,
+      "phase5": 10,
+      "phase6": 2
+    }
+  }
+}

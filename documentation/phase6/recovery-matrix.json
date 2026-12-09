@@ -1,0 +1,66 @@
+{
+  "product": "Corp. MobiCore 1.0.2",
+  "base_branch": "recovery/phase-5-original-mapping-engine",
+  "base_commit": "93d9810782799a31934fd6c4ad1b1585c57d4f46",
+  "evidence": "verification.json",
+  "original_assets_sha256_verified": 8,
+  "original_access": {
+    "restored": false,
+    "deleted_repositories_reviewed": false,
+    "repositories_queried_for_deployments": 17,
+    "deployment_records_reviewed": 25,
+    "matching_deployment_records": 0,
+    "matching_email_results": 0
+  },
+  "desktop_cpp": {
+    "editable_fragments_added": 2,
+    "compiled_tests_passed": 2
+  },
+  "ios_bridge_and_mapper": {
+    "editable_fragments_added": 2,
+    "directional_contact_assertions_passed": 9,
+    "touch_tick_assertions_passed": 8,
+    "native_aot_assertions_passed": 17
+  },
+  "ios_sidecar": {
+    "standard_imports_verified": 105,
+    "delayed_imports_verified": 18,
+    "first_party_modules_recovered": 0
+  },
+  "android_cursor": {
+    "original_classes_verified": 41,
+    "original_method_declarations": 252,
+    "original_concrete_methods": 250,
+    "original_abstract_methods": 2,
+    "original_native_methods": 0,
+    "java_classes_compared": 12,
+    "java_methods_compared": 42,
+    "concrete_methods_without_candidate": 208,
+    "new_java_methods_compared": 8,
+    "identical_instruction_text": 17,
+    "matching_invocation_order": 34,
+    "host_id_modes_passed": 2
+  },
+  "qml": {
+    "original_units": 71,
+    "normalized_matches": 33,
+    "new_normalized_matches": 3,
+    "partial_candidates": 37,
+    "structural_only": 1,
+    "matching_objects": 5332,
+    "matching_bindings": 19117,
+    "matching_qml_methods": 40
+  },
+  "pascal": {
+    "original_internal_bodies_indexed": 55,
+    "new_editable_routines_compiled": 2,
+    "editable_routines_cumulative": 22
+  },
+  "python_tests_passed": {"phase3": 11, "phase4": 11, "phase5": 10, "phase6": 2},
+  "physical_validation": {
+    "ios_usb_devices_detected": 0,
+    "android_adb_devices_detected": 0,
+    "original_session_tested": false
+  },
+  "overall_original_source_recovery_percent": null
+}

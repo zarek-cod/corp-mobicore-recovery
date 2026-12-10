@@ -1,0 +1,61 @@
+{
+  "product": "Corp. MobiCore 1.0.2",
+  "base_commit": "6de7e084cb608370e9a03ea86a7fc2381e58df0e",
+  "evidence": "verification.json",
+  "original_artifacts_sha256_verified": 8,
+  "observed": {
+    "activation_reported_by_owner": true,
+    "owner_screenshot_android_usb_step": "USB link; debugging authorization pending",
+    "desktop_window_responding": true,
+    "activation_status_and_expiry_directly_seen": false
+  },
+  "physically_verified": {
+    "android_adb_online": 0,
+    "android_adb_unauthorized": 0,
+    "android_adb_offline": 0,
+    "ios_devices_visible_by_usb": 0,
+    "bridge_and_sidecar_running_in_current_session": false,
+    "media_mapping_and_reconnect_end_to_end": false,
+    "editor_live_export": false
+  },
+  "existing_profiles": {
+    "locally_preserved_and_verified": 6,
+    "container_version": 1
+  },
+  "qml": {
+    "total": 71,
+    "matched": 35,
+    "new_editable_and_verified": 2,
+    "partial": 35,
+    "structural_only": 1,
+    "objects": 5333,
+    "bindings": 19129,
+    "methods": 41
+  },
+  "previous_measured_source_coverage": {
+    "java_candidates": 42,
+    "java_concrete_methods": 250,
+    "pascal_routines_compiled": 22,
+    "pascal_bodies_indexed": 55
+  },
+  "license_manager_pro": {
+    "local_cli_and_sqlite": true,
+    "new_authority_supported": true,
+    "original_issuer_recovered": false,
+    "original_1_0_2_compatibility_tested": false
+  },
+  "python_tests_passed": {
+    "phase3": 11,
+    "phase4": 11,
+    "phase5": 10,
+    "phase6": 2,
+    "phase7": 3
+  },
+  "pending": [
+    "expiry and original issuer",
+    "live USB sessions and mapping",
+    "in-app profile export",
+    "first-party Sidecar modules",
+    "original full build projects"
+  ]
+}

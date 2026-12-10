@@ -1,5 +1,7 @@
 # Corp. MobiCore 1.0.2
 
+La [fase 7](documentation/phase7/README.md) verifica la ejecución del cliente original, documenta seis perfiles guardados y recupera dos diálogos QML del flujo de conexión.
+
 La [fase 6](documentation/phase6/README.md) verifica código editable adicional de Bridge, Desktop, el cursor Android y el instalador. Recompila tres unidades QML más con coincidencia de bytecode normalizado.
 
 La [fase 5](documentation/phase5/README.md) recupera cuerpos del motor original de entrada, perfiles, proyección iOS, cursor Android y asistente de instalación. Incluye diez unidades QML adicionales verificadas.

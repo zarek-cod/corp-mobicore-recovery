@@ -1,0 +1,146 @@
+{
+  "local_date": "2026-12-09",
+  "original_artifact_sha256": {
+    "CorpMobiCore-Setup-1.0.2-x64.exe": "c40705b6d55dc307cbb3cdce057c8b8344fb554aeedcfee0655615b96abe6383",
+    "MobiCoreDesktop.exe": "06830236a10b48eb7d560c7817453c57cf465963e708b647be40ceff4a83c4b1",
+    "MobiCoreUsbDriver.exe": "25683a7eb360e0cbe8cc87264a0e50a2c111deb32ab9af75f1566e6f11a62869",
+    "MobiCoreBenchmark.exe": "f9d12de11d14a1d1d56122964972a00c8b781247ff1172eafe1d5bcf213719f0",
+    "ios/MobiCoreIosBridge.exe": "d3b21665695f67294074358808a5ef24be9faeb05b0219a8585ba821305781ab",
+    "ios/sidecar/MobiCoreIosSidecar.exe": "de07ef2e80113e0b82048f9cda8ab10ae3d9673b3ffa038ccf7495c1d2f27ca6",
+    "mobicore-cursor.jar": "a5e1f3ceddd5f8c79a931c52b76db3dc13968697ce02854ec9d394e16b0eb0e3",
+    "scrcpy-server.jar": "deacb991ed2509715160ffdc7907e47b4160eb30d1566217e9047fd5b8850cae"
+  },
+  "installed_components": {
+    "MobiCoreIosSidecar": {
+      "version": "1.0.2",
+      "sha256": "de07ef2e80113e0b82048f9cda8ab10ae3d9673b3ffa038ccf7495c1d2f27ca6"
+    },
+    "MobiCoreDesktop": {
+      "version": "1.0.2",
+      "sha256": "06830236a10b48eb7d560c7817453c57cf465963e708b647be40ceff4a83c4b1"
+    },
+    "MobiCoreIosBridge": {
+      "version": "1.0.2",
+      "sha256": "d3b21665695f67294074358808a5ef24be9faeb05b0219a8585ba821305781ab"
+    }
+  },
+  "desktop": {
+    "rea_pe_evidence": "ev_aa814e39102f3e04572e2bc6909305c64fe4c3fe807ba0516e280d0c9e566308",
+    "pe_imports": 1835,
+    "pe_dll_count": 72,
+    "samples": [
+      {
+        "working_set_mib": 283.04,
+        "private_mib": 216.95,
+        "thread_count": 106,
+        "cpu_percent_of_one_core": 16.75
+      },
+      {
+        "working_set_mib": 258.73,
+        "private_mib": 216.78,
+        "thread_count": 101,
+        "cpu_percent_of_one_core": 26.48
+      }
+    ],
+    "selected_loaded_modules": [
+      "AudioSes.dll",
+      "d3d11.dll",
+      "dxgi.dll",
+      "MFPlat.DLL",
+      "MMDevApi.dll",
+      "Qt6Core.dll",
+      "Qt6Gui.dll",
+      "Qt6Network.dll",
+      "Qt6OpenGL.dll",
+      "Qt6Qml.dll",
+      "Qt6QmlMeta.dll",
+      "Qt6QmlModels.dll",
+      "Qt6QmlWorkerScript.dll",
+      "Qt6Quick.dll",
+      "Qt6QuickControls2.dll",
+      "Qt6QuickControls2Basic.dll",
+      "Qt6QuickControls2Impl.dll",
+      "Qt6QuickDialogs2.dll",
+      "Qt6QuickDialogs2QuickImpl.dll",
+      "Qt6QuickDialogs2Utils.dll",
+      "Qt6QuickLayouts.dll",
+      "Qt6QuickShapes.dll",
+      "Qt6QuickTemplates2.dll",
+      "Qt6Svg.dll",
+      "qwindows.dll",
+      "WINUSB.DLL"
+    ]
+  },
+  "phone_counts": {
+    "android": {
+      "status": "queried",
+      "online": 0,
+      "unauthorized": 0,
+      "offline": 0,
+      "other": 0
+    },
+    "ios": {
+      "usb_devices": 0,
+      "local_pair_record": "device-count"
+    },
+    "apple_mobile_device_service": "Running"
+  },
+  "logs": {
+    "files_read": 12,
+    "lines_with_keyword": {
+      "bridge": 2,
+      "sidecar": 15,
+      "android": 43,
+      "hevc": 9,
+      "decoder": 6,
+      "h264": 11
+    },
+    "literal_adjacent_event_terms": {
+      "bridge_started": 2
+    }
+  },
+  "profile_shapes": {
+    "count": 6,
+    "component_counts": [
+      0,
+      17,
+      17,
+      17,
+      18,
+      22
+    ],
+    "container_version": 1,
+    "inner_schema_version": 1
+  },
+  "qml_new": [
+    {
+      "resource": "/MobiCore/ui/components/DeviceChooserDialog.qml",
+      "original_sha256": "ae4e3f47d532bcd161aff5b5763a632dcd52cec53070b0e6af0f29fb5f6df32b",
+      "source_sha256": "9720a0f05caf915d84d3c06b03149bff057d15b2b8e6ecc29b05ed98d15bafa0",
+      "recompiled_sha256": "949d2ef0c1614ecf077868b95e45cdb6c20f349a63079f74269e96b47c805bc5",
+      "matches": {
+        "objects": 19,
+        "bindings": 70,
+        "methods": 0
+      }
+    },
+    {
+      "resource": "/MobiCore/ui/components/ConnectionErrorDialog.qml",
+      "original_sha256": "0168c4576958a31187f7a18ac1f8f2f6dc31fdcc159650a90079c20fad459614",
+      "source_sha256": "2ba965482c1ae60f2985462db521238f2756cc1a48e2bb2c5fa130523ef5798d",
+      "recompiled_sha256": "b05802549afb04dc52be8cbff9043ec0a2191cb3a21312ca0efada37eac8635a",
+      "matches": {
+        "objects": 37,
+        "bindings": 143,
+        "methods": 1
+      }
+    }
+  ],
+  "python_tests_passed": {
+    "phase3": 11,
+    "phase4": 11,
+    "phase5": 10,
+    "phase6": 2,
+    "phase7": 3
+  }
+}

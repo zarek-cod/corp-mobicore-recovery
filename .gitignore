@@ -40,6 +40,8 @@ __pycache__/
 !/recovered-source/phase6-qml/
 !/recovered-source/phase6-android/
 /laboratory/phase6/
+/laboratory/phase7/
+!/recovered-source/phase7-qml/
 /tools/phase6/ios-mapper/bin/
 /tools/phase6/ios-mapper/obj/
 /laboratory/phase4/

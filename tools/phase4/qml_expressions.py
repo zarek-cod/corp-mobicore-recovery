@@ -174,6 +174,8 @@ def lift_path(offset, accumulator, registers, trace, previous_conditions, instru
             accumulator = Value(literal(PRIMITIVES[opcode]))
         elif opcode == "LoadUndefined":
             accumulator = Value("undefined")
+        elif opcode == "DefineObjectLiteral" and args["argc"] == 0:
+            accumulator = Value("({})")
         elif opcode == "LoadInt":
             accumulator = Value(str(args["value"]))
         elif opcode == "LoadRuntimeString":

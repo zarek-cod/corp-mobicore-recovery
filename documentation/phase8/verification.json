@@ -1,0 +1,273 @@
+{
+  "observed_local_date": "2026-12-10",
+  "original_sha256": {
+    "CorpMobiCore-Setup-1.0.2-x64.exe": "c40705b6d55dc307cbb3cdce057c8b8344fb554aeedcfee0655615b96abe6383",
+    "MobiCoreDesktop.exe": "06830236a10b48eb7d560c7817453c57cf465963e708b647be40ceff4a83c4b1",
+    "MobiCoreUsbDriver.exe": "25683a7eb360e0cbe8cc87264a0e50a2c111deb32ab9af75f1566e6f11a62869",
+    "MobiCoreBenchmark.exe": "f9d12de11d14a1d1d56122964972a00c8b781247ff1172eafe1d5bcf213719f0",
+    "ios/MobiCoreIosBridge.exe": "d3b21665695f67294074358808a5ef24be9faeb05b0219a8585ba821305781ab",
+    "ios/sidecar/MobiCoreIosSidecar.exe": "de07ef2e80113e0b82048f9cda8ab10ae3d9673b3ffa038ccf7495c1d2f27ca6",
+    "mobicore-cursor.jar": "a5e1f3ceddd5f8c79a931c52b76db3dc13968697ce02854ec9d394e16b0eb0e3",
+    "scrcpy-server.jar": "deacb991ed2509715160ffdc7907e47b4160eb30d1566217e9047fd5b8850cae"
+  },
+  "verified_installed_identity": {
+    "MobiCoreIosSidecar": {
+      "version": "1.0.2",
+      "sha256": "de07ef2e80113e0b82048f9cda8ab10ae3d9673b3ffa038ccf7495c1d2f27ca6"
+    },
+    "MobiCoreDesktop": {
+      "version": "1.0.2",
+      "sha256": "06830236a10b48eb7d560c7817453c57cf465963e708b647be40ceff4a83c4b1"
+    },
+    "MobiCoreIosBridge": {
+      "version": "1.0.2",
+      "sha256": "d3b21665695f67294074358808a5ef24be9faeb05b0219a8585ba821305781ab"
+    }
+  },
+  "ios_usb": {
+    "usb_devices": 1,
+    "local_pair_record": "present",
+    "trusted_session": true
+  },
+  "process_lineage": {
+    "desktop_spawned_bridge": true,
+    "bridge_spawned_sidecar": true
+  },
+  "process_samples": [
+    {
+      "name": "MobiCoreDesktop",
+      "window_present": true,
+      "window_responding": true,
+      "thread_count": 192,
+      "working_set_mib": 400.88,
+      "private_mib": 487.05,
+      "cpu_percent_of_one_core": 27.55,
+      "selected_loaded_modules": [
+        "AudioSes.dll",
+        "d3d11.dll",
+        "dxgi.dll",
+        "MFPlat.DLL",
+        "MMDevApi.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "Qt6Network.dll",
+        "Qt6OpenGL.dll",
+        "Qt6Qml.dll",
+        "Qt6QmlMeta.dll",
+        "Qt6QmlModels.dll",
+        "Qt6QmlWorkerScript.dll",
+        "Qt6Quick.dll",
+        "Qt6QuickControls2.dll",
+        "Qt6QuickControls2Basic.dll",
+        "Qt6QuickControls2Impl.dll",
+        "Qt6QuickDialogs2.dll",
+        "Qt6QuickDialogs2QuickImpl.dll",
+        "Qt6QuickDialogs2Utils.dll",
+        "Qt6QuickLayouts.dll",
+        "Qt6QuickShapes.dll",
+        "Qt6QuickTemplates2.dll",
+        "Qt6Svg.dll",
+        "qwindows.dll",
+        "WINUSB.DLL"
+      ]
+    },
+    {
+      "name": "MobiCoreIosBridge",
+      "window_present": false,
+      "window_responding": null,
+      "thread_count": 9,
+      "working_set_mib": 36.14,
+      "private_mib": 25.7,
+      "cpu_percent_of_one_core": 0,
+      "selected_loaded_modules": []
+    },
+    {
+      "name": "MobiCoreIosSidecar",
+      "window_present": false,
+      "window_responding": null,
+      "thread_count": 13,
+      "working_set_mib": 106.04,
+      "private_mib": 84.07,
+      "cpu_percent_of_one_core": 3.52,
+      "selected_loaded_modules": [
+        "python315.dll"
+      ]
+    }
+  ],
+  "latest_android_probe": {
+    "status": "queried",
+    "online": 0,
+    "unauthorized": 0,
+    "offline": 0,
+    "other": 0
+  },
+  "ui": {
+    "video_displayed": true,
+    "fps_range_seen": [
+      50,
+      60
+    ],
+    "render_pc_ms_range_seen": [
+      0.1,
+      1.2
+    ],
+    "editor_original_opened": true,
+    "duplicate_created": true,
+    "export_success_toast": true,
+    "prior_profile_reselected": true,
+    "editor_closed_stream_still_active": true
+  },
+  "video_gpu_engines": {
+    "3D": 5,
+    "VideoDecode": 4
+  },
+  "audio_wasapi": {
+    "first_desktop_sample": {
+      "render_sessions": 1,
+      "active_sessions": 1,
+      "peak_readings": 12,
+      "peak_linear": 0
+    },
+    "second_desktop_sample": {
+      "render_sessions": 1,
+      "active_sessions": 1,
+      "peak_readings": 12,
+      "peak_linear": 0
+    }
+  },
+  "sidecar_runtime": {
+    "python_315_loaded": true,
+    "extensions_by_provider": [
+      {
+        "package": "chardet",
+        "modules": 29
+      },
+      {
+        "package": "charset_normalizer",
+        "modules": 2
+      },
+      {
+        "package": "Crypto",
+        "modules": 3
+      },
+      {
+        "package": "cryptography",
+        "modules": 1
+      },
+      {
+        "package": "psutil",
+        "modules": 1
+      },
+      {
+        "package": "qh3",
+        "modules": 1
+      },
+      {
+        "package": "site-packages-root",
+        "modules": 2
+      },
+      {
+        "package": "standard-runtime",
+        "modules": 17
+      },
+      {
+        "package": "wcwidth",
+        "modules": 1
+      },
+      {
+        "package": "win32",
+        "modules": 1
+      }
+    ],
+    "all_observed_native_extensions_from_packaged_python": 58,
+    "pyav_native_module_seen": false
+  },
+  "profile_export": {
+    "bytes": 15954,
+    "format_version": 1,
+    "schema_version": 1,
+    "profile_fields": [
+      "components",
+      "createdOn",
+      "game",
+      "hotkeys",
+      "id",
+      "name",
+      "schemaVersion",
+      "sensitivity",
+      "switchKey"
+    ],
+    "component_count": 18,
+    "component_types": {
+      "tap": 16,
+      "camera": 1,
+      "macro": 1
+    },
+    "previous_profiles_with_equal_components": 1
+  },
+  "qml": {
+    "unit": "/MobiCore/ui/components/PlatformOnlyTag.qml",
+    "input_sha256": "d2ad8f0eeca3beaa09f96b219a84fd2491817f54196e787595c06c14345c5f39",
+    "published_source_sha256": "f4603b02db333eaae97d7a3f272a67b51981c2e79f237ab3b3ead31ce85470be",
+    "compiled_public_source_sha256": "ef38956dafbd3670c9fd00383462b6c9fec6acb4101d6209c96204ff5c66a377",
+    "roundtrip": {
+      "objects": 11,
+      "bindings": 42,
+      "methods": 0
+    }
+  },
+  "android": {
+    "method": "ControlChannel.f(a,long)",
+    "comparison": {
+      "instruction_text_identical": false,
+      "ordered_invocations_match": true,
+      "invocation_counts_match": true,
+      "branches": [
+        9,
+        9
+      ],
+      "catch_regions": [
+        0,
+        0
+      ]
+    }
+  },
+  "manager": {
+    "format": "Windows PE32+ AMD64 GUI",
+    "sha256": "92a4e27709ed0ed8f6aa45cbb1be8a4fb23151227a1e68ba7aa3020ae85bf22a",
+    "bytes": 15987278,
+    "source_and_packaged_self_tests": {
+      "source": {
+        "status": "passed",
+        "tk": "8.6.15",
+        "panels_rendered": 8,
+        "snapshot_restored": true,
+        "certificate_verified": true
+      },
+      "packaged": {
+        "status": "passed",
+        "tk": "8.6.15",
+        "panels_rendered": 8,
+        "snapshot_restored": true,
+        "certificate_verified": true
+      }
+    }
+  },
+  "tests": {
+    "python": {
+      "phase3": 11,
+      "phase4": 11,
+      "phase5": 10,
+      "phase6": 2,
+      "phase7": 3,
+      "phase8": 5
+    },
+    "managed_and_native_aot_csharp_assertions_each": 22,
+    "inno_pascal_compile_only": "passed",
+    "cpp_ctest": [
+      "cut_frame_pixels",
+      "video_resource_release"
+    ],
+    "android_public_java_recompile": "identical JVM bytecode"
+  }
+}

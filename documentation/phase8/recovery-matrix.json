@@ -1,0 +1,47 @@
+{
+  "product": "Corp. MobiCore 1.0.2",
+  "base_commit": "e69c58b0d9b475989287e946be9e2daef247a6cb",
+  "sha256_original_artifacts_verified": 8,
+  "original_runtime": {
+    "access_demonstrated": true,
+    "expiry_and_license_type_read_directly": false,
+    "iphone_trusted_usb_session": true,
+    "native_bridge_and_sidecar_observed": true,
+    "ios_pc_video_observed": true,
+    "wasapi_render_session_observed": true,
+    "audible_ios_output_verified": false,
+    "original_editor_verified": true,
+    "new_profile_export_verified": true,
+    "keyboard_mouse_mapping_end_to_end_verified": false,
+    "phone_only_mode_tested": false,
+    "reconnect_tested": false,
+    "android_devices_online": 0
+  },
+  "original_source": {
+    "qml_units": 71,
+    "qml_exact": 36,
+    "qml_partial": 34,
+    "qml_structural": 1,
+    "android_compared_concrete_methods": 43,
+    "android_total_concrete_methods": 250,
+    "pascal_recovered_ifps_routines": 23,
+    "pascal_total_ifps_bodies": 55,
+    "new_csharp_rotation_assertions": 5,
+    "first_party_sidecar_python_sources_recovered": 0,
+    "new_cpp_cutframe_origin_function": 1
+  },
+  "license_admin": {
+    "standalone_windows_x64_gui_verified": true,
+    "original_issuer_recovered": false,
+    "original_1_0_2_compatibility_tested": false,
+    "deleted_repositories_owner_ui_checked": false
+  },
+  "python_tests_passed": {
+    "phase3": 11,
+    "phase4": 11,
+    "phase5": 10,
+    "phase6": 2,
+    "phase7": 3,
+    "phase8": 5
+  }
+}

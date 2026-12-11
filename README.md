@@ -1,5 +1,7 @@
 # Corp. MobiCore 1.0.2
 
+La [fase 8](documentation/phase8/README.md) verifica la transmisión USB real desde el iPhone, el arranque del Bridge y del Sidecar y la exportación de un perfil desde el editor original. Incluye el administrador gráfico independiente de licencias.
+
 La [fase 7](documentation/phase7/README.md) verifica la ejecución del cliente original, documenta seis perfiles guardados y recupera dos diálogos QML del flujo de conexión.
 
 La [fase 6](documentation/phase6/README.md) verifica código editable adicional de Bridge, Desktop, el cursor Android y el instalador. Recompila tres unidades QML más con coincidencia de bytecode normalizado.

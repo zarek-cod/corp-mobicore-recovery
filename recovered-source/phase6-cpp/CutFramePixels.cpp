@@ -28,4 +28,24 @@ std::optional<CutFramePixels> cutFramePixels(double itemWidth, double itemHeight
     return CutFramePixels{corners, border, drawBorder && pixelWidth > innerThreshold && pixelHeight > innerThreshold};
 }
 
+// Visibility update at 0x141a9ca60, called from the item-change handler.
+bool cutFramePixelOriginChanged(bool visible, std::optional<double> devicePixelRatio,
+    std::array<double, 2> sceneOrigin, std::array<double, 2> previousOrigin)
+{
+    if (!visible) {
+        return false;
+    }
+    for (std::size_t axis = 0; axis < sceneOrigin.size(); ++axis) {
+        double origin = -1.0;
+        if (devicePixelRatio) {
+            const double scaled = sceneOrigin[axis] * *devicePixelRatio;
+            origin = scaled - std::floor(scaled);
+        }
+        if (std::abs(origin - previousOrigin[axis]) > 0.0001) {
+            return true;
+        }
+    }
+    return false;
+}
+
 }

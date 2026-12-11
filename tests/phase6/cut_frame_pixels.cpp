@@ -3,6 +3,7 @@
 #include <cstdlib>
 
 using mobicore_recovery::desktop_evidence::cutFramePixels;
+using mobicore_recovery::desktop_evidence::cutFramePixelOriginChanged;
 
 int main()
 {
@@ -22,6 +23,14 @@ int main()
         return EXIT_FAILURE;
     }
     if (cutFramePixels(8, 8, 0.9, 8, 1, 1, 2, 1, true, {true, true, true, true})) {
+        return EXIT_FAILURE;
+    }
+    if (cutFramePixelOriginChanged(false, 2.0, {350, 400}, {0.5, 0.5}) ||
+        cutFramePixelOriginChanged(true, 2.0, {-0.2, 1.25}, {0.60005, 0.5}) ||
+        !cutFramePixelOriginChanged(true, 2.0, {-0.2, 1.25}, {0.6002, 0.5}) ||
+        !cutFramePixelOriginChanged(true, 2.0, {-0.2, 1.25}, {0.6, 0.6}) ||
+        cutFramePixelOriginChanged(true, std::nullopt, {0, 0}, {-1, -1}) ||
+        !cutFramePixelOriginChanged(true, std::nullopt, {0, 0}, {-1, 0})) {
         return EXIT_FAILURE;
     }
 }

@@ -40,3 +40,12 @@ if (schedule.Interval != 20_000 || schedule.NextDeadline(60_000) != 80_000 ||
     schedule.AnchorAfterWait(80_000, 78_000, true) != 78_000)
     throw new InvalidOperationException("Touch tick scheduling differs at a recovered boundary");
 Console.WriteLine("8 touch tick assertions passed");
+
+var quarterTurn = DirectionalContact.RotateDirection(7, 0, Math.PI / 2, 0.8, 0.5);
+Close(quarterTurn.X, 0);
+Close(quarterTurn.Y, 1);
+Close(quarterTurn.Magnitude, 0.4);
+var identity = DirectionalContact.RotateDirection(3, -4, 0, 1, 1);
+Close(identity.X, 0.6);
+Close(identity.Y, -0.8);
+Console.WriteLine("5 direction rotation assertions passed");

@@ -25,6 +25,21 @@ public static class DirectionalContact
         return (ClampOrdered(x, 0.005, 0.995), ClampOrdered(y, 0.005, maxY));
     }
 
+    // Geometric portion of the rotated branch at RVA 0xb5f0, after the caller updates
+    // its angle and gain. It returns the rotated unit vector before contact-state offsets.
+    public static (double X, double Y, double Magnitude) RotateDirection(
+        double xDirection, double yDirection, double radians, double magnitude, double gain)
+    {
+        double length = Math.Sqrt(xDirection * xDirection + yDirection * yDirection);
+        if (!(length > 0))
+            throw new ArgumentOutOfRangeException(nameof(xDirection), "A nonzero movement vector is required.");
+        double x = xDirection / length;
+        double y = yDirection / length;
+        double cosine = Math.Cos(radians);
+        double sine = Math.Sin(radians);
+        return (x * cosine - y * sine, y * cosine + sine * x, magnitude * gain);
+    }
+
     private static double ClampOrdered(double value, double minimum, double maximum)
     {
         if (!(minimum <= value))

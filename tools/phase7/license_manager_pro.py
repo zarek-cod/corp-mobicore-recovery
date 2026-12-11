@@ -19,7 +19,10 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey,
 
 
 AUDIENCE = "corp-mobicore-license-manager-pro/v1"
-PRESETS = {"day": 1, "week": 7, "month": 30, "year": 365, "perpetual": None}
+PRESETS = {"day": 1, "3-days": 3, "week": 7, "15-days": 15, "month": 30,
+           "90-days": 90, "180-days": 180, "year": 365, "perpetual": None}
+MAX_CERTIFICATE_BYTES = 8192
+MAX_TIMESTAMP = 253402300799
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS authorities (
     id TEXT PRIMARY KEY, label TEXT NOT NULL, public_key BLOB NOT NULL, encrypted_key BLOB NOT NULL
@@ -43,48 +46,95 @@ def encode(data):
 
 
 def decode(value):
-    return b64decode(value + "=" * (-len(value) % 4), altchars=b"-_", validate=True)
+    if not isinstance(value, str) or not re.fullmatch(r"[A-Za-z0-9_-]+", value):
+        raise ValueError("Invalid base64url field")
+    data = b64decode(value + "=" * (-len(value) % 4), altchars=b"-_", validate=True)
+    if encode(data) != value:
+        raise ValueError("Noncanonical base64url field")
+    return data
+
+
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("Duplicate certificate field")
+        result[key] = value
+    return result
+
+
+def is_hex(value, length):
+    return isinstance(value, str) and len(value) == length and re.fullmatch(r"[0-9a-f]+", value) is not None
+
+
+def unpack_certificate(certificate):
+    if len(certificate) > MAX_CERTIFICATE_BYTES:
+        raise ValueError("Certificate is larger than the supported format")
+    envelope = json.loads(certificate, object_pairs_hook=unique_object)
+    if not isinstance(envelope, dict) or envelope.keys() != {"payload", "signature"}:
+        raise ValueError("Unexpected certificate envelope")
+    payload, signature = decode(envelope["payload"]), decode(envelope["signature"])
+    claims = json.loads(payload, object_pairs_hook=unique_object)
+    if (not isinstance(claims, dict) or claims.keys() != {"aud", "id", "issuer", "device", "nbf", "exp"}
+            or claims["aud"] != AUDIENCE or not is_hex(claims["id"], 32)
+            or not is_hex(claims["issuer"], 64) or not is_hex(claims["device"], 64) or len(signature) != 64):
+        raise ValueError("Unexpected certificate fields or audience")
+    starts, expires = claims["nbf"], claims["exp"]
+    if (type(starts) is not int or not 0 <= starts <= MAX_TIMESTAMP or
+            (expires is not None and (type(expires) is not int or not starts < expires <= MAX_TIMESTAMP))):
+        raise ValueError("Invalid certificate validity interval")
+    return claims, payload, signature
 
 
 def sign_certificate(key, issuer, device, days, now):
     if days is not None and (type(days) is not int or not 1 <= days <= 36500):
         raise ValueError("Choose between 1 and 36500 days or a perpetual license")
+    if not is_hex(issuer, 64) or not is_hex(device, 64) or type(now) is not int or not 0 <= now <= MAX_TIMESTAMP:
+        raise ValueError("Invalid authority, device or issue time")
     claims = {"aud": AUDIENCE, "id": uuid4().hex, "issuer": issuer, "device": device,
               "nbf": now, "exp": None if days is None else now + days * 86400}
+    if claims["exp"] is not None and claims["exp"] > MAX_TIMESTAMP:
+        raise ValueError("Certificate expiration exceeds the supported range")
     payload = json.dumps(claims, separators=(",", ":"), sort_keys=True).encode()
     certificate = json.dumps({"payload": encode(payload), "signature": encode(key.sign(payload))}).encode() + b"\n"
     return claims["id"], certificate
 
 
 def verify_certificate(certificate, public_key, device, now, revoked=()):
-    envelope = json.loads(certificate)
-    payload = decode(envelope["payload"])
-    Ed25519PublicKey.from_public_bytes(public_key).verify(decode(envelope["signature"]), payload)
-    claims = json.loads(payload)
-    if claims["aud"] != AUDIENCE or claims["issuer"] != sha256(public_key).hexdigest():
-        raise ValueError("Certificate audience or authority does not match")
+    claims, payload, signature = unpack_certificate(certificate)
+    Ed25519PublicKey.from_public_bytes(public_key).verify(signature, payload)
+    if claims["issuer"] != sha256(public_key).hexdigest():
+        raise ValueError("Certificate authority does not match")
     if claims["device"] != device or claims["id"] in revoked:
         raise ValueError("Certificate is for another device or has been revoked")
     starts, expires = claims["nbf"], claims["exp"]
-    if type(starts) is not int or starts > now or (expires is not None and (type(expires) is not int or now >= expires)):
+    if starts > now or (expires is not None and now >= expires):
         raise ValueError("Certificate is outside its validity period")
     return claims
 
 
 def private_path(path):
     path = path.resolve()
-    repository = Path(__file__).resolve().parents[2]
-    if path.is_relative_to(repository):
+    if any((parent / ".git").exists() for parent in path.parents):
         raise ValueError("Store administrative data outside the source repository")
     return path
 
 
 def open_store(path):
     path = private_path(path)
-    path.parent.mkdir(parents=True, exist_ok=True)
+    path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
     db = sqlite3.connect(path)
-    db.execute("PRAGMA foreign_keys = ON")
-    db.executescript(SCHEMA)
+    try:
+        db.execute("PRAGMA foreign_keys = ON")
+        db.execute("PRAGMA trusted_schema = OFF")
+        db.executescript(SCHEMA)
+        with db:
+            db.execute("BEGIN IMMEDIATE")
+            if not any(row[1] == "retired_at" for row in db.execute("PRAGMA table_info(authorities)")):
+                db.execute("ALTER TABLE authorities ADD COLUMN retired_at INTEGER")
+    except sqlite3.Error:
+        db.close()
+        raise
     return db
 
 
@@ -92,7 +142,7 @@ def audit(db, action, subject, now):
     db.execute("INSERT INTO audit(action, subject, performed_at) VALUES (?, ?, ?)", (action, subject, now))
 
 
-def create_authority(db, label, password, now):
+def authority_record(label, password):
     if not password:
         raise ValueError("A passphrase is required to protect the private key")
     key = Ed25519PrivateKey.generate()
@@ -100,10 +150,28 @@ def create_authority(db, label, password, now):
     issuer = sha256(public).hexdigest()
     protected_key = key.private_bytes(serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8,
                                       serialization.BestAvailableEncryption(password))
+    return issuer, label, public, protected_key
+
+
+def create_authority(db, label, password, now):
+    record = authority_record(label, password)
+    issuer = record[0]
     with db:
-        db.execute("INSERT INTO authorities VALUES (?, ?, ?, ?)", (issuer, label, public, protected_key))
+        db.execute("INSERT INTO authorities(id, label, public_key, encrypted_key) VALUES (?, ?, ?, ?)", record)
         audit(db, "create-authority", issuer, now)
     return issuer
+
+
+def rotate_authority(db, issuer, label, password, now):
+    record = authority_record(label, password)
+    with db:
+        changed = db.execute("UPDATE authorities SET retired_at=? WHERE id=? AND retired_at IS NULL", (now, issuer))
+        if not changed.rowcount:
+            raise ValueError("The authority is missing or already retired")
+        db.execute("INSERT INTO authorities(id, label, public_key, encrypted_key) VALUES (?, ?, ?, ?)", record)
+        audit(db, "retire-authority", issuer, now)
+        audit(db, "create-authority", record[0], now)
+    return record[0]
 
 
 def add_client(db, name, now):
@@ -133,10 +201,13 @@ def issue(db, issuer, device, duration, password, now, renewal=None):
     with db:
         db.execute("BEGIN IMMEDIATE")
         if renewal is not None:
-            issuer, device, revoked_at = require_row(db, "SELECT authority,device,revoked_at FROM licenses WHERE id=?", renewal)
+            previous_issuer, device, revoked_at = require_row(db, "SELECT authority,device,revoked_at FROM licenses WHERE id=?", renewal)
             if revoked_at is not None:
                 raise ValueError("The previous certificate has already been revoked")
-        encrypted, = require_row(db, "SELECT encrypted_key FROM authorities WHERE id=?", issuer)
+            issuer = issuer or previous_issuer
+        encrypted, retired = require_row(db, "SELECT encrypted_key,retired_at FROM authorities WHERE id=?", issuer)
+        if retired is not None:
+            raise ValueError("The authority is retired; choose an active authority")
         key = serialization.load_pem_private_key(encrypted, password=password)
         license_id, certificate = sign_certificate(key, issuer, device, duration, now)
         db.execute("INSERT INTO licenses VALUES (?, ?, ?, ?, NULL)", (license_id, issuer, device, certificate))
@@ -158,9 +229,8 @@ def revoke(db, license_id, now):
 
 def read_certificate(db, issuer, device, path, now, import_record=False):
     key, = require_row(db, "SELECT public_key FROM authorities WHERE id=?", issuer)
-    if path.stat().st_size > 8192:
-        raise ValueError("Certificate is larger than the supported format")
-    data = path.read_bytes()
+    with path.open("rb") as incoming:
+        data = incoming.read(MAX_CERTIFICATE_BYTES + 1)
     with db:
         if import_record:
             db.execute("BEGIN IMMEDIATE")
@@ -179,13 +249,32 @@ def export_bytes(destination, data):
         stream.write(data)
 
 
+def verify_store(db):
+    required = {"authorities", "clients", "devices", "licenses", "audit"}
+    tables = {name for name, in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    if (not required.issubset(tables) or db.execute("PRAGMA integrity_check").fetchall() != [("ok",)]
+            or db.execute("PRAGMA foreign_key_check").fetchone() is not None):
+        raise ValueError("SQLite backup failed its integrity checks")
+
+
 def backup(db, destination):
     destination = private_path(destination)
     with TemporaryDirectory(dir=destination.parent) as folder:
         stage = Path(folder) / "snapshot.db"
         with closing(sqlite3.connect(stage)) as output:
             db.backup(output)
+            verify_store(output)
         destination.hardlink_to(stage)
+
+
+def restore(source, destination):
+    source = source.resolve(strict=True)
+    destination = private_path(destination)
+    destination.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+    with closing(sqlite3.connect(source.as_uri() + "?mode=ro", uri=True)) as origin:
+        origin.execute("PRAGMA trusted_schema = OFF")
+        verify_store(origin)
+        backup(origin, destination)
 
 
 def duration(args):
@@ -211,6 +300,8 @@ def main():
             choice = subparser.add_mutually_exclusive_group(required=True)
             choice.add_argument("--preset", choices=PRESETS)
             choice.add_argument("--days", type=int)
+        if command == "renew":
+            subparser.add_argument("--issuer", help="Active successor authority after key rotation")
     args = parser.parse_args()
     now = int(time.time())
     try:

@@ -41,7 +41,11 @@ __pycache__/
 !/recovered-source/phase6-android/
 /laboratory/phase6/
 /laboratory/phase7/
+/laboratory/phase8/
 !/recovered-source/phase7-qml/
+!/recovered-source/installer-pascal/
+!/recovered-source/qml/
+!/recovered-source/android-cursor-java/
 /tools/phase6/ios-mapper/bin/
 /tools/phase6/ios-mapper/obj/
 /laboratory/phase4/

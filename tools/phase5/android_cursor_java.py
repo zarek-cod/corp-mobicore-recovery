@@ -138,7 +138,7 @@ def write(path, text):
     path.write_text(text, encoding="utf-8")
 
 
-def prepare_sources(baseline, source, fixture, include_pointers_state=False):
+def prepare_sources(baseline, source, fixture, include_pointers_state=False, include_control_timing=False):
     full = []
     for relative in VERIFIED_DERIVATIONS:
         original = baseline / PACKAGE / relative
@@ -186,6 +186,8 @@ def prepare_sources(baseline, source, fixture, include_pointers_state=False):
             "public static double i(double d, int i, int i2, boolean z)",
         )
     ]
+    if include_control_timing:
+        methods.append(method_source(original_control, "public static boolean f(a aVar, long j)"))
     send = method_source(original_control, "public void send(DeviceMessage deviceMessage)")
     methods.append(send.replace("send(DeviceMessage deviceMessage)", "send(DeviceMessage deviceMessage) throws java.io.IOException", 1))
     channel = source / PACKAGE / "control/ControlChannel.java"
@@ -254,6 +256,7 @@ public abstract class h {
     public static long r;
     public static float t;
     public static float u;
+    public static long d(long pointerId) { throw new AssertionError("compile-time fixture"); }
 }
 """)
 
@@ -287,7 +290,8 @@ def run(args):
     source, fixtures = output / "java", output / "compile-fixtures"
     classes = output / "classes"
     classes.mkdir(parents=True, exist_ok=True)
-    selected = prepare_sources(args.java_input, source, fixtures, include_pointers_state=args.include_pointers_state)
+    selected = prepare_sources(args.java_input, source, fixtures, include_pointers_state=args.include_pointers_state,
+                               include_control_timing=args.include_control_timing)
     response = output / "javac.rsp"
     write(response, "\n".join(f'"{path.as_posix()}"' for path in selected) + "\n")
     classpath = os.pathsep.join(map(str, (args.android_jar.resolve(), args.upstream_types.resolve())))
@@ -371,6 +375,7 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--original-jar", type=Path)
     parser.add_argument("--include-pointers-state", action="store_true")
+    parser.add_argument("--include-control-timing", action="store_true")
     run(parser.parse_args())
 
 
